@@ -2,7 +2,13 @@
 
 > 团队协作仓库：<https://github.com/wxc-1314-ops/wxc-HFUT>
 >
-> 当前分支集成的是生理信号检测模块：**POS_D2 非接触式脉搏信号提取、可视化平台、PulseStudio-v5 手环对比接口**。疲劳识别模型及其他模块由团队其他成员继续集成。本模块不代表已经完成疲劳程度判定模型。
+> **挑战杯集成版 · feature/challenge6-integration**
+>
+> [操作与复现](使用说明.md) · [试验结果和限制](试验结果.md) · [项目复盘视频（3 分 05 秒）](docs/项目复盘.mp4) · [中文字幕](docs/项目复盘.srt)
+
+`challenge/` 在保留原 POS_D2 面板的基础上，集成单目视频行为与生理特征、LSTM 和四头注意力、离线回放、腕表对照及表格导出。下文介绍原 POS_D2 模块。新研究台的入口是 `python challenge/app.py`，环境和数据准备见[使用说明](使用说明.md)。
+
+**仅供研究。** 仓库不含原片、样例缓存或模型权重。无权重时可提取特征并导出。首轮融合模型把 65 个测试窗口全部判为疲劳，分类效果未达标。腕表对照仅做过模拟验证，研究台不发送刺激指令。
 
 ## 1. 项目背景与研究目标
 
@@ -125,18 +131,11 @@ wxc-HFUT/
 ## 7. 从 GitHub 克隆项目
 
 ```powershell
-git clone https://github.com/wxc-1314-ops/wxc-HFUT.git
+git clone --branch feature/challenge6-integration https://github.com/wxc-1314-ops/wxc-HFUT.git
 cd wxc-HFUT
 ```
 
-在生理信号模块的 Pull Request 合并之前，可以检出开发分支：
-
-```powershell
-git fetch origin feature/pos-d2-physiology
-git switch -c feature/pos-d2-physiology origin/feature/pos-d2-physiology
-```
-
-合并后的稳定版本以 `main` 分支为准。不要直接在 `main` 上做未经验证的开发。
+原版生理信号面板仍在 `POS_D2_Panel/`。如果只需查看原分支，可访问 [feature/pos-d2-physiology](https://github.com/wxc-1314-ops/wxc-HFUT/tree/feature/pos-d2-physiology)。
 
 ## 8. 已有 rppg_env 环境的配置方法
 
