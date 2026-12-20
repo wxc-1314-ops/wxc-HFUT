@@ -1,0 +1,86 @@
+# ===== Python 缓存与本地环境 =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+bin/
+obj/
+.venv/
+venv/
+env/
+rppg_env/
+
+# ===== 个人配置与敏感信息 =====
+local_settings.json
+*.local.json
+.env
+.env.*
+!.env.example
+*.token
+*.pem
+*.key
+secrets/
+# 公共模板必须保留
+!local_settings.example.json
+
+# ===== 数据集、视频和实验输出 =====
+数据集/
+UTA-RLDD/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.m4v
+*.webm
+results/
+output/
+outputs/
+*.xlsx
+*.xls
+*.csv
+*.npy
+*.npz
+*.log
+*.tmp
+~$*
+*.pkl
+*.pickle
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# ===== 图片与隐私 =====
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+# 文档中的示意图片可以显式放行（不要放实验对象人脸图）
+!docs/**/*.png
+!docs/**/*.jpg
+!docs/**/*.jpeg
+
+# ===== 压缩包与可执行构建产物 =====
+*.zip
+*.rar
+*.7z
+*.exe
+*.msi
+
+# ===== IDE / 系统 =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
