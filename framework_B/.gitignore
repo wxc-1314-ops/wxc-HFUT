@@ -1,0 +1,28 @@
+# Keep local data, output and all training runs out of the branch.
+/index/
+/v2_control/
+/run/*
+!/run/models/
+/run/models/*
+!/run/models/active/
+!/run/models/all/
+!/run/models/qk/
+!/run/models/paper_pose/
+/run/models/*/*
+# Only the four reviewed, inference-only pairs belong here.
+!/run/models/active/fusion.pt
+!/run/models/active/selected.json
+!/run/models/all/fusion.pt
+!/run/models/all/selected.json
+!/run/models/qk/fusion.pt
+!/run/models/qk/selected.json
+!/run/models/paper_pose/fusion.pt
+!/run/models/paper_pose/selected.json
+*.jsonl
+*.sqlite*
+*.part
+*.pt.tmp
+*.local
+*.dll
+*.bin
+*.npz
