@@ -1,0 +1,26 @@
+{
+  "独立测试版": [
+    "B_independent_main_s2026_f0_e10",
+    "1c56c987d3a588abd0abbb35de7d0e96ca1dc48c597bfb5067fa096df580f8d1",
+    0.5,
+    "Settings(width=128, block=30, eye_mix=0.35, phys=0.4, aux=0.35, clip=0.5, temp=1, events=1, center_aux=0.97, readout='step', normalize='robust', paper_frames=False, relative=0.6, sustained=3, eye_range=1, pct_gain=0.5)"
+  ],
+  "点积实验版": [
+    "B_QK_18_s2026_e10_pure",
+    "435373735f697260d65ecb831292ff8291cb741f3c5b9106c749f86b325d3be6",
+    0.5,
+    "Settings(width=128, block=30, eye_mix=0.35, phys=0.4, aux=0.35, clip=0.5, temp=1, events=0.0, center_aux=0.97, readout='step', normalize='robust', paper_frames=False, relative=0.6, sustained=3, eye_range=1, pct_gain=0.5)"
+  ],
+  "论文校正版": [
+    "B_paper_pose_qk_s2026_e10",
+    "404acaed1eaa40b714c443918e415d4d6bf983fb3c9bf5d6fc601121d39b91d7",
+    0.5,
+    "Settings(width=128, block=30, eye_mix=0.35, phys=0.4, aux=0.35, clip=0.5, temp=1, events=0.0, center_aux=0.97, readout='step', normalize='robust', paper_frames=False, relative=0.6, sustained=3, eye_range=1, pct_gain=0.5)"
+  ],
+  "全量复训版": [
+    "B_all_fusion_s2026_f0_e10",
+    "ed5ba87c0c39a36bdcb47737959b13811783505ea75b6924ad8d76a544d33173",
+    0.5,
+    "Settings(width=128, block=30, eye_mix=0.35, phys=0.4, aux=0.35, clip=0.5, temp=1, events=1, center_aux=0.97, readout='step', normalize='robust', paper_frames=False, relative=0.6, sustained=3, eye_range=1, pct_gain=0.5)"
+  ]
+}

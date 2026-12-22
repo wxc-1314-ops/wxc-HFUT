@@ -1,0 +1,7 @@
+{
+  "python": "../rppg_env/rppg_env/python.exe",
+  "dataset_root": "../数据集",
+  "pulse_studio": "../PulseStudio-v5.exe",
+  "confirm": 3,
+  "cooldown": 60
+}

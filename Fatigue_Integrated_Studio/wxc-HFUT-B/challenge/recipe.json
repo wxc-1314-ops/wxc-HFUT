@@ -1,0 +1,45 @@
+{
+  "recipe": {
+    "settings": {
+      "width": 128,
+      "block": 30,
+      "eye_mix": 0.35,
+      "phys": 0.4,
+      "aux": 0.35,
+      "clip": 0.5,
+      "temp": 1,
+      "events": 1,
+      "center_aux": 0.97,
+      "readout": "step",
+      "normalize": "robust",
+      "paper_frames": false,
+      "relative": 0.6,
+      "sustained": 3,
+      "eye_range": 1,
+      "pct_gain": 0.5
+    },
+    "lr": 0.001,
+    "wd": 0.0002,
+    "batch": 32,
+    "epochs": 10,
+    "mode": "fusion",
+    "seed": 2026,
+    "noise": 0.1
+  },
+  "policy": "fixed",
+  "selection": "只在原有 18 人的 53 段视频上选择。主配置 s128d 以人分组五折、三种随机种子，兼顾召回率、折内 AUC、折间区分能力和种子稳定性，再与逐人留出结果核查。第 10 轮，阈值 0.5。新人员不参与选择。",
+  "development_only": [
+    "run/dev/policy/{2026,4101,7301}/s128d.json",
+    "run/dev/leave_one/s128d/summary.json"
+  ],
+  "predefined": {
+    "primary_seed": 2026,
+    "other_seeds": [
+      4101,
+      7301
+    ],
+    "comparison": "V2 refit E03 cut .5 on 18 subjects",
+    "sensitivity": "V2 refit E12 and V2 historical checkpoint, V2-matched training windows",
+    "diagnostic": "All ablations are diagnostic and never substitute for the primary model."
+  }
+}
