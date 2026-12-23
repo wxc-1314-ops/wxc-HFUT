@@ -84,3 +84,12 @@ outputs/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# ===== 12.23 平台与训练交接的本地产物（不入库） =====
+/fatigue_model.json
+/POS_D2_Panel12.23/fatigue_model.json
+/POS_D2_Panel12.23/local_settings.json
+/training/config.json
+/training/extracted_features/
+/training/runs/
+/training/model_release/
