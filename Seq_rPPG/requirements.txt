@@ -1,0 +1,16 @@
+# Seq-rPPG 单视频推理依赖
+# 原仓库环境：Python 3.9 + TensorFlow 2.12 + Keras 2.12 + mediapipe 0.10.8
+# 建议为本模块单独建一个环境，不要和 POS_D2 的 rppg_env（numpy 1.26.4）混用。
+#
+# TensorFlow 2.12 要求 numpy<1.24，因此这里固定 numpy<1.24。
+tensorflow==2.12.0
+keras==2.12.0
+numpy>=1.22,<1.24
+scipy
+opencv-python
+alphashape
+# 原仓库固定 mediapipe==0.10.8；当前 PyPI 已找不到该版本，这里使用同一 0.10.x
+# 系列中仍提供 mp.solutions.face_mesh 接口的版本（本地未完整实测）。
+mediapipe==0.10.21
+# 仅在 --show-wave 时需要
+matplotlib
