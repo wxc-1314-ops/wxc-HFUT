@@ -1,0 +1,7 @@
+{
+  "weights": "lstm_mha_ten.pt",
+  "columns": ["EAR","MAR","PERCLOS","Pitch","Roll","HR","AVNN","SDNN","RMSSD","LF/HF"],
+  "frames": 900,
+  "positive": "疲劳",
+  "normalization": "window_minmax"
+}
