@@ -1,0 +1,204 @@
+{
+  "created": "2026-12-29T12:56:23",
+  "this_is_formal_training": true,
+  "reference": "刘佳佳硕士论文《基于视频面部特征和生理特征的非接触式疲劳检测》训练思路",
+  "extract_dir": "C:\\Users\\think\\Doubao\\chats\\2026-12-26\\new-chat-1\\wxc-HFUT-rppg-behavior-events\\training\\extracted_features_sqi04",
+  "frames": 300,
+  "window_stride": 300,
+  "feature_columns": [
+    "EAR",
+    "MAR",
+    "PERCLOS",
+    "Pitch",
+    "Roll",
+    "HR",
+    "AVNN",
+    "SDNN",
+    "RMSSD",
+    "LF/HF"
+  ],
+  "label_cfg": {
+    "non_fatigue_states": [
+      0
+    ],
+    "fatigue_states": [
+      10
+    ],
+    "exclude_states": [
+      5
+    ]
+  },
+  "label_mapping": {
+    "0": 0,
+    "10": 1
+  },
+  "excluded_states": [
+    5
+  ],
+  "split": {
+    "cfg": {
+      "seed": 42,
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "seed": 42,
+    "subjects": {
+      "train": [
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "18",
+        "19",
+        "2",
+        "23",
+        "24",
+        "25",
+        "26",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "43",
+        "44",
+        "45",
+        "46",
+        "48",
+        "5",
+        "51",
+        "53",
+        "54",
+        "55",
+        "57",
+        "58",
+        "59",
+        "6",
+        "60",
+        "7",
+        "9"
+      ],
+      "val": [
+        "1",
+        "20",
+        "27",
+        "3",
+        "41",
+        "47",
+        "50",
+        "52",
+        "56"
+      ],
+      "test": [
+        "10",
+        "11",
+        "17",
+        "21",
+        "22",
+        "4",
+        "42",
+        "49",
+        "8"
+      ]
+    },
+    "sizes": {
+      "train": 42,
+      "val": 9,
+      "test": 9
+    },
+    "window_counts": {
+      "train": 3173,
+      "val": 845,
+      "test": 621
+    },
+    "subject_split_note": "按受试者划分；同一受试者的所有视频/窗口只进入一个划分"
+  },
+  "model": {
+    "input_dim": 10,
+    "lstm_units": 64,
+    "attention_heads": 4,
+    "head_dim": 16,
+    "dropout_rate": 0.3,
+    "bidirectional": false,
+    "fc": [
+      64,
+      32,
+      1
+    ],
+    "threshold": 0.5,
+    "file": "FacePhys_Panel/lstm_mha_ten.py",
+    "file_sha256": "dcee3a9407a27f1bf84eda211cfdea893681c3a2cb3d54de0a89a0fcb519fd48",
+    "sigmoid": "在平台推理/评估时施于模型原始 logit 一次；训练损失为 BCEWithLogitsLoss"
+  },
+  "normalization": "window_minmax (per-window per-column MinMax; span<10*eps 时 span=1)",
+  "missing_value_handling": "按 training/config.json 的 missing_values 策略构建 300 帧窗口；要求同一面部片段、相邻帧间隔<=0.6s；bounded_interp 模式下行为五维必须完整，生理五维仅对连续片段内<=max_gap_seconds 的短缺口沿用上一有效值，并限制整窗/单通道原始缺失比例，不外推、不跨片段、不填零",
+  "missing_policy": {
+    "mode": "bounded_interp",
+    "fill_method": "ffill",
+    "max_gap_seconds": 15.0,
+    "max_missing_fraction": 0.35,
+    "max_channel_missing_fraction": 0.5,
+    "behavior_max_missing_fraction": 0.0,
+    "fill_channels": [
+      "HR",
+      "AVNN",
+      "SDNN",
+      "RMSSD",
+      "LF/HF"
+    ]
+  },
+  "sampling": "每个源视频帧一行；不重采样到 15 Hz；不同源帧率下 300 帧对应时长不同（12.5fps=24.0s，15fps=20.0s，30fps=10.0s）",
+  "training": {
+    "epochs": 80,
+    "batch_size": 32,
+    "accum_steps": 1,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "pos_weight": 1.0,
+    "pos_weight_spec": "none",
+    "early_stopping": true,
+    "early_stopping_patience": 15,
+    "early_stopping_min_delta": 0.001,
+    "stopped_early": true,
+    "seed": 42,
+    "device": "cpu",
+    "threshold": 0.5,
+    "selection": "val_loss",
+    "optimizer": "AdamW",
+    "loss": "BCEWithLogitsLoss",
+    "checkpoint_resume": false,
+    "init_weights": null
+  },
+  "dataset_stats": {
+    "videos": 182,
+    "videos_used": 122,
+    "videos_skipped_state": 60,
+    "videos_no_window": 5,
+    "windows": 4639,
+    "windows_interpolated": 353,
+    "skipped_states": {
+      "5": 60
+    },
+    "extraction_versions": {
+      "37b8b07638c40208b453e8e1f4c979fdcd1b92f774e30499c8ce49c1d5f5cbc3": 4639
+    },
+    "missing_mode": "bounded_interp",
+    "max_gap_seconds": 15.0,
+    "max_missing_fraction": 0.35
+  },
+  "versions": {
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "torch": "2.15.0+cpu"
+  }
+}

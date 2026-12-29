@@ -1,0 +1,50 @@
+{
+  "_comment": "UTA-RLDD 十维 LSTM-MHA 训练配置。300 帧不重叠窗口；训练时 0(Alert) 为非疲劳、10(Drowsy) 为疲劳，排除 state 5(Low Vigilant) 以降低视频级标签噪声；阈值校准和最终评估仍按 0/5 非疲劳、10 疲劳。",
+  "dataset_root": "E:/UTA-RLDD",
+  "extract_dir": "training/extracted_features",
+  "frames": 300,
+  "window_stride": 300,
+  "rotation": "auto",
+  "missing_values": {
+    "mode": "bounded_interp",
+    "fill_method": "ffill",
+    "max_gap_seconds": 15.0,
+    "max_missing_fraction": 0.35,
+    "max_channel_missing_fraction": 0.5,
+    "behavior_max_missing_fraction": 0.0,
+    "fill_channels": ["HR", "AVNN", "SDNN", "RMSSD", "LF/HF"]
+  },
+  "labels": {
+    "non_fatigue_states": [0],
+    "fatigue_states": [10],
+    "exclude_states": [5]
+  },
+  "split": {
+    "seed": 42,
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "model": {
+    "input_dim": 10,
+    "lstm_units": 64,
+    "attention_heads": 4,
+    "head_dim": 16,
+    "dropout_rate": 0.3,
+    "bidirectional": false
+  },
+  "training": {
+    "epochs": 80,
+    "batch_size": 32,
+    "gradient_accumulation_steps": 1,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "pos_weight": "none",
+    "early_stopping_patience": 15,
+    "early_stopping_min_delta": 0.001,
+    "threshold": 0.5,
+    "seed": 42,
+    "device": "auto",
+    "selection": "val_loss"
+  }
+}

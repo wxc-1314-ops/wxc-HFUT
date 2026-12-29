@@ -5,6 +5,10 @@ import numpy as np
 class Display(list):
     pass
 
+
+SQI_MIN = 0.4  # 短/长窗 SQI 低于此值时不输出 AVNN/SDNN/RMSSD/LF-HF（仅保留诊断值）
+
+
 class InvalidStep(FloatingPointError):
     pass
 
@@ -65,7 +69,7 @@ class Pulse:
         self.last_wave=np.array([])
         def put(i,v,flag):
             if v is not None and np.isfinite(v):
-                if not score>.5:
+                if not score>SQI_MIN:
                     diagnostic[i]=float(v)
                     if i:
                         values.flags[i]='低 SQI'

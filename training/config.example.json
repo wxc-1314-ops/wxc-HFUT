@@ -1,0 +1,36 @@
+{
+  "_comment": "复制为 training/config.json 后修改 dataset_root 和 extract_dir（如需）；相对路径按仓库根目录解析。labels 显式定义 0/5/10 的用法，exclude_states 填 [5] 且把 non_fatigue_states 改为 [0] 即为排除 5 级的对照设置。window_stride 是帧步长：900=不重叠，25 约等于平台在 12.5 fps 源视频上每 2 秒一次的滑动刷新；若源视频主要不是 12.5 fps，可设为 round(2*FPS) 或 900。",
+  "dataset_root": "D:/ResearchData/UTA-RLDD",
+  "extract_dir": "training/extracted_features",
+  "frames": 900,
+  "window_stride": 25,
+  "rotation": "auto",
+  "labels": {
+    "non_fatigue_states": [0, 5],
+    "fatigue_states": [10],
+    "exclude_states": []
+  },
+  "split": {
+    "seed": 42,
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "model": {
+    "input_dim": 10,
+    "lstm_units": 64,
+    "attention_heads": 4,
+    "head_dim": 16,
+    "dropout_rate": 0.3,
+    "bidirectional": false
+  },
+  "training": {
+    "epochs": 80,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "threshold": 0.5,
+    "seed": 42,
+    "device": "auto",
+    "selection": "val_auc"
+  }
+}

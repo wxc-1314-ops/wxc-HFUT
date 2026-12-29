@@ -1,0 +1,50 @@
+{
+  "split": "test",
+  "split_window_count": 621,
+  "threshold": 0.5,
+  "metrics": {
+    "accuracy": 0.6409017713365539,
+    "precision": 0.8358974358974359,
+    "recall": 0.4604519774011299,
+    "f1": 0.5938069216757741,
+    "auc": 0.7404198142152817,
+    "threshold": 0.5,
+    "n": 621,
+    "n_positive": 354,
+    "n_negative": 267,
+    "confusion_matrix": [
+      [
+        235,
+        32
+      ],
+      [
+        191,
+        163
+      ]
+    ]
+  },
+  "model_dir": "C:\\Users\\think\\Doubao\\chats\\2026-12-26\\new-chat-1\\wxc-HFUT-rppg-behavior-events\\training\\runs\\ten64_300_no5_sqi04_conservative",
+  "weights": "lstm_mha_ten.pt",
+  "weights_sha256": "a4793c2f55e2d64cc9eb8ef77c4c6fd0ce8f06abeb945afd4cfca147da6fbe3b",
+  "frames": 300,
+  "feature_columns": [
+    "EAR",
+    "MAR",
+    "PERCLOS",
+    "Pitch",
+    "Roll",
+    "HR",
+    "AVNN",
+    "SDNN",
+    "RMSSD",
+    "LF/HF"
+  ],
+  "normalization": "window_minmax",
+  "sigmoid_applied_once": true,
+  "platform_check": {
+    "checked_windows": 5,
+    "max_abs_diff": 0.0,
+    "passed": true,
+    "predictor_model": "FacePhys_Panel/fatigue.py Predictor"
+  }
+}

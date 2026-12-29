@@ -1,0 +1,149 @@
+{
+  "run_dir": "C:\\Users\\think\\Doubao\\chats\\2026-12-26\\new-chat-1\\wxc-HFUT-rppg-behavior-events\\training\\runs\\ten64_300_no5_sqi04",
+  "out_dir": "C:\\Users\\think\\Doubao\\chats\\2026-12-26\\new-chat-1\\wxc-HFUT-rppg-behavior-events\\training\\runs\\ten64_300_no5_sqi04_conservative",
+  "frames": 300,
+  "window_stride": 300,
+  "evaluation_label_mapping": {
+    "non_fatigue_states": [
+      0,
+      5
+    ],
+    "fatigue_states": [
+      10
+    ],
+    "exclude_states": []
+  },
+  "bias_calibration": {
+    "validation_f1_threshold": 0.5949999999999998,
+    "validation_f1_at_threshold": 0.41839762611275966,
+    "validation_alert_fpr_at_threshold": 0.0975609756097561,
+    "max_alert_fpr_constraint": 0.1,
+    "logit_bias_shift": -0.3846743384390896,
+    "original_final_bias": 0.003636687994003296,
+    "calibrated_final_bias": -0.3810376524925232,
+    "note": "平台仍按 score>0.5 判疲劳；偏置已并入最后一层 Linear.bias"
+  },
+  "validation": {
+    "all_states_metrics": {
+      "accuracy": 0.6866506794564349,
+      "precision": 0.5899581589958159,
+      "recall": 0.32413793103448274,
+      "f1": 0.41839762611275966,
+      "auc": 0.654420216362407,
+      "threshold": 0.5,
+      "n": 1251,
+      "n_positive": 435,
+      "n_negative": 816,
+      "confusion_matrix": [
+        [
+          718,
+          98
+        ],
+        [
+          294,
+          141
+        ]
+      ]
+    },
+    "alert_vs_drowsy_metrics": {
+      "accuracy": 0.6047337278106509,
+      "precision": 0.7790055248618785,
+      "recall": 0.32413793103448274,
+      "f1": 0.4577922077922077,
+      "auc": 0.6908774880852256,
+      "threshold": 0.5,
+      "n": 845,
+      "n_positive": 435,
+      "n_negative": 410,
+      "confusion_matrix": [
+        [
+          370,
+          40
+        ],
+        [
+          294,
+          141
+        ]
+      ]
+    },
+    "by_state": {
+      "0": {
+        "windows": 410,
+        "pred_positive_rate": 0.0975609756097561,
+        "mean_score": 0.3413228988647461
+      },
+      "5": {
+        "windows": 406,
+        "pred_positive_rate": 0.14285714285714285,
+        "mean_score": 0.3703380525112152
+      },
+      "10": {
+        "windows": 435,
+        "pred_positive_rate": 0.32413793103448274,
+        "mean_score": 0.46787652373313904
+      }
+    }
+  },
+  "test": {
+    "all_states_metrics": {
+      "accuracy": 0.6838842975206612,
+      "precision": 0.5863309352517986,
+      "recall": 0.4604519774011299,
+      "f1": 0.5158227848101267,
+      "auc": 0.6828060877086439,
+      "threshold": 0.5,
+      "n": 968,
+      "n_positive": 354,
+      "n_negative": 614,
+      "confusion_matrix": [
+        [
+          499,
+          115
+        ],
+        [
+          191,
+          163
+        ]
+      ]
+    },
+    "alert_vs_drowsy_metrics": {
+      "accuracy": 0.6409017713365539,
+      "precision": 0.8358974358974359,
+      "recall": 0.4604519774011299,
+      "f1": 0.5938069216757741,
+      "auc": 0.7404198142152817,
+      "threshold": 0.5,
+      "n": 621,
+      "n_positive": 354,
+      "n_negative": 267,
+      "confusion_matrix": [
+        [
+          235,
+          32
+        ],
+        [
+          191,
+          163
+        ]
+      ]
+    },
+    "by_state": {
+      "0": {
+        "windows": 267,
+        "pred_positive_rate": 0.1198501872659176,
+        "mean_score": 0.3634181320667267
+      },
+      "5": {
+        "windows": 347,
+        "pred_positive_rate": 0.23919308357348704,
+        "mean_score": 0.4196683168411255
+      },
+      "10": {
+        "windows": 354,
+        "pred_positive_rate": 0.4604519774011299,
+        "mean_score": 0.5146605372428894
+      }
+    }
+  },
+  "weights_sha256": "a4793c2f55e2d64cc9eb8ef77c4c6fd0ce8f06abeb945afd4cfca147da6fbe3b"
+}

@@ -36,7 +36,8 @@ class FatigueView:
         w,h=c.winfo_width(),c.winfo_height()
         text(17,22,'疲劳判定    /    LSTM–MHA',FG,16)
         text(w-18,22,'10 维    ·    64 单元    ·    4 头',MUTED,13,'e')
-        text(17,59,label,('#ff7979' if f.alarm else MINT) if p!=None else GOLD,24)
+        label_color='#ff7979' if f.alarm else GOLD if label=='疑似疲劳' else MINT
+        text(17,59,label,label_color if p!=None else GOLD,24)
         text(w-18,59,'模型分数    '+('—' if p is None else f'{p:.4f}'),FG,17,'e')
         text(17,91,f.status[:45],MUTED,13)
         text(17,116,f'连续完整输入   {n} / {f.window.maxlen} 帧      '+('缺少  '+', '.join(missing) if missing else '输入完整' if n else '等待数据'),MUTED,12)

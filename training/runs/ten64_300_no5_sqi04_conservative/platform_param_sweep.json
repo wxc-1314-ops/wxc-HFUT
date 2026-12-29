@@ -1,0 +1,4233 @@
+{
+  "model_dir": "training\\runs\\ten64_300_no5_sqi04_conservative",
+  "grid_size": 133,
+  "max_val_fpr": 0.2,
+  "selected": {
+    "threshold": 0.45,
+    "confirm_seconds": 20.0,
+    "val_state0_alarm_rate": 0.1111111111111111,
+    "val_state5_alarm_rate": 0.4444444444444444,
+    "val_state10_alarm_rate": 0.6666666666666666,
+    "val_youden": 0.5555555555555556,
+    "val": {
+      "0": {
+        "videos": 9,
+        "alarm_videos": 1,
+        "alarm_rate": 0.1111111111111111,
+        "mean_alarm_fraction": 0.0009632519385445263,
+        "mean_episodes": 0.2222222222222222
+      },
+      "5": {
+        "videos": 9,
+        "alarm_videos": 4,
+        "alarm_rate": 0.4444444444444444,
+        "mean_alarm_fraction": 0.0032805356380138095,
+        "mean_episodes": 0.5555555555555556
+      },
+      "10": {
+        "videos": 9,
+        "alarm_videos": 6,
+        "alarm_rate": 0.6666666666666666,
+        "mean_alarm_fraction": 0.03588436799392571,
+        "mean_episodes": 2.0
+      }
+    }
+  },
+  "selected_reason": "满足验证集 state0 报警率<=0.20，且 state10 检出率最高",
+  "selected_test": {
+    "0": {
+      "videos": 9,
+      "alarm_videos": 1,
+      "alarm_rate": 0.1111111111111111,
+      "mean_alarm_fraction": 0.00047690096129608054,
+      "mean_episodes": 0.1111111111111111
+    },
+    "5": {
+      "videos": 9,
+      "alarm_videos": 3,
+      "alarm_rate": 0.3333333333333333,
+      "mean_alarm_fraction": 0.021878243258343602,
+      "mean_episodes": 0.8888888888888888
+    },
+    "10": {
+      "videos": 10,
+      "alarm_videos": 6,
+      "alarm_rate": 0.6,
+      "mean_alarm_fraction": 0.07945131922729035,
+      "mean_episodes": 2.2
+    }
+  },
+  "baseline_0.5_3s": {
+    "val": {
+      "0": {
+        "videos": 9,
+        "alarm_videos": 7,
+        "alarm_rate": 0.7777777777777778,
+        "mean_alarm_fraction": 0.038973033692109735,
+        "mean_episodes": 4.222222222222222
+      },
+      "5": {
+        "videos": 9,
+        "alarm_videos": 9,
+        "alarm_rate": 1.0,
+        "mean_alarm_fraction": 0.05511863815966035,
+        "mean_episodes": 5.888888888888889
+      },
+      "10": {
+        "videos": 9,
+        "alarm_videos": 8,
+        "alarm_rate": 0.8888888888888888,
+        "mean_alarm_fraction": 0.16666045390252218,
+        "mean_episodes": 12.0
+      }
+    },
+    "test": {
+      "0": {
+        "videos": 9,
+        "alarm_videos": 8,
+        "alarm_rate": 0.8888888888888888,
+        "mean_alarm_fraction": 0.030035344939124027,
+        "mean_episodes": 3.888888888888889
+      },
+      "5": {
+        "videos": 9,
+        "alarm_videos": 8,
+        "alarm_rate": 0.8888888888888888,
+        "mean_alarm_fraction": 0.10519228756071183,
+        "mean_episodes": 7.444444444444445
+      },
+      "10": {
+        "videos": 10,
+        "alarm_videos": 9,
+        "alarm_rate": 0.9,
+        "mean_alarm_fraction": 0.22131299563887094,
+        "mean_episodes": 10.1
+      }
+    }
+  },
+  "grid": [
+    {
+      "threshold": 0.45,
+      "confirm_seconds": 3.0,
+      "val_state0_alarm_rate": 0.7777777777777778,
+      "val_state5_alarm_rate": 1.0,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.11111111111111105,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 7,
+          "alarm_rate": 0.7777777777777778,
+          "mean_alarm_fraction": 0.04529916269511169,
+          "mean_episodes": 5.333333333333333
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 9,
+          "alarm_rate": 1.0,
+          "mean_alarm_fraction": 0.07788397690415873,
+          "mean_episodes": 8.0
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.19877067060723885,
+          "mean_episodes": 13.777777777777779
+        }
+      }
+    },
+    {
+      "threshold": 0.45,
+      "confirm_seconds": 5.0,
+      "val_state0_alarm_rate": 0.7777777777777778,
+      "val_state5_alarm_rate": 1.0,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.11111111111111105,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 7,
+          "alarm_rate": 0.7777777777777778,
+          "mean_alarm_fraction": 0.031139995278120995,
+          "mean_episodes": 3.6666666666666665
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 9,
+          "alarm_rate": 1.0,
+          "mean_alarm_fraction": 0.056131676764184055,
+          "mean_episodes": 5.666666666666667
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.16108969948846166,
+          "mean_episodes": 11.222222222222221
+        }
+      }
+    },
+    {
+      "threshold": 0.45,
+      "confirm_seconds": 8.0,
+      "val_state0_alarm_rate": 0.6666666666666666,
+      "val_state5_alarm_rate": 0.8888888888888888,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 6,
+          "alarm_rate": 0.6666666666666666,
+          "mean_alarm_fraction": 0.016859921605588975,
+          "mean_episodes": 2.111111111111111
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.03381448882772537,
+          "mean_episodes": 3.6666666666666665
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.11762721634659878,
+          "mean_episodes": 8.444444444444445
+        }
+      }
+    },
+    {
+      "threshold": 0.45,
+      "confirm_seconds": 10.0,
+      "val_state0_alarm_rate": 0.6666666666666666,
+      "val_state5_alarm_rate": 0.7777777777777778,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 6,
+          "alarm_rate": 0.6666666666666666,
+          "mean_alarm_fraction": 0.010465063027332439,
+          "mean_episodes": 1.6666666666666667
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 7,
+          "alarm_rate": 0.7777777777777778,
+          "mean_alarm_fraction": 0.0227873205641062,
+          "mean_episodes": 2.3333333333333335
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.09322148210358668,
+          "mean_episodes": 6.222222222222222
+        }
+      }
+    },
+    {
+      "threshold": 0.45,
+      "confirm_seconds": 15.0,
+      "val_state0_alarm_rate": 0.3333333333333333,
+      "val_state5_alarm_rate": 0.4444444444444444,
+      "val_state10_alarm_rate": 0.6666666666666666,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.0033423332566022926,
+          "mean_episodes": 0.4444444444444444
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.01082781049101277,
+          "mean_episodes": 1.0
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 6,
+          "alarm_rate": 0.6666666666666666,
+          "mean_alarm_fraction": 0.05807049060955478,
+          "mean_episodes": 3.6666666666666665
+        }
+      }
+    },
+    {
+      "threshold": 0.45,
+      "confirm_seconds": 20.0,
+      "val_state0_alarm_rate": 0.1111111111111111,
+      "val_state5_alarm_rate": 0.4444444444444444,
+      "val_state10_alarm_rate": 0.6666666666666666,
+      "val_youden": 0.5555555555555556,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0009632519385445263,
+          "mean_episodes": 0.2222222222222222
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.0032805356380138095,
+          "mean_episodes": 0.5555555555555556
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 6,
+          "alarm_rate": 0.6666666666666666,
+          "mean_alarm_fraction": 0.03588436799392571,
+          "mean_episodes": 2.0
+        }
+      }
+    },
+    {
+      "threshold": 0.45,
+      "confirm_seconds": 30.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.0,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.015062840980061214,
+          "mean_episodes": 1.0
+        }
+      }
+    },
+    {
+      "threshold": 0.475,
+      "confirm_seconds": 3.0,
+      "val_state0_alarm_rate": 0.7777777777777778,
+      "val_state5_alarm_rate": 1.0,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.11111111111111105,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 7,
+          "alarm_rate": 0.7777777777777778,
+          "mean_alarm_fraction": 0.04377083601723523,
+          "mean_episodes": 4.777777777777778
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 9,
+          "alarm_rate": 1.0,
+          "mean_alarm_fraction": 0.06673458401172705,
+          "mean_episodes": 7.555555555555555
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.18313525475128212,
+          "mean_episodes": 12.88888888888889
+        }
+      }
+    },
+    {
+      "threshold": 0.475,
+      "confirm_seconds": 5.0,
+      "val_state0_alarm_rate": 0.7777777777777778,
+      "val_state5_alarm_rate": 1.0,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.11111111111111105,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 7,
+          "alarm_rate": 0.7777777777777778,
+          "mean_alarm_fraction": 0.030636990579655472,
+          "mean_episodes": 3.5555555555555554
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 9,
+          "alarm_rate": 1.0,
+          "mean_alarm_fraction": 0.047015970310274234,
+          "mean_episodes": 4.777777777777778
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.1476718107705043,
+          "mean_episodes": 10.666666666666666
+        }
+      }
+    },
+    {
+      "threshold": 0.475,
+      "confirm_seconds": 8.0,
+      "val_state0_alarm_rate": 0.6666666666666666,
+      "val_state5_alarm_rate": 0.7777777777777778,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 6,
+          "alarm_rate": 0.6666666666666666,
+          "mean_alarm_fraction": 0.016538837626074127,
+          "mean_episodes": 2.111111111111111
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 7,
+          "alarm_rate": 0.7777777777777778,
+          "mean_alarm_fraction": 0.02720963886831423,
+          "mean_episodes": 3.0
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.1054612650440037,
+          "mean_episodes": 7.777777777777778
+        }
+      }
+    },
+    {
+      "threshold": 0.475,
+      "confirm_seconds": 10.0,
+      "val_state0_alarm_rate": 0.6666666666666666,
+      "val_state5_alarm_rate": 0.7777777777777778,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 6,
+          "alarm_rate": 0.6666666666666666,
+          "mean_alarm_fraction": 0.010143979047817596,
+          "mean_episodes": 1.6666666666666667
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 7,
+          "alarm_rate": 0.7777777777777778,
+          "mean_alarm_fraction": 0.018379514650278914,
+          "mean_episodes": 2.111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.08323042075884055,
+          "mean_episodes": 5.555555555555555
+        }
+      }
+    },
+    {
+      "threshold": 0.475,
+      "confirm_seconds": 15.0,
+      "val_state0_alarm_rate": 0.3333333333333333,
+      "val_state5_alarm_rate": 0.4444444444444444,
+      "val_state10_alarm_rate": 0.6666666666666666,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.003021249277087451,
+          "mean_episodes": 0.4444444444444444
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.007906557344266114,
+          "mean_episodes": 0.7777777777777778
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 6,
+          "alarm_rate": 0.6666666666666666,
+          "mean_alarm_fraction": 0.05229888587167369,
+          "mean_episodes": 3.2222222222222223
+        }
+      }
+    },
+    {
+      "threshold": 0.475,
+      "confirm_seconds": 20.0,
+      "val_state0_alarm_rate": 0.1111111111111111,
+      "val_state5_alarm_rate": 0.3333333333333333,
+      "val_state10_alarm_rate": 0.4444444444444444,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0006421679590296841,
+          "mean_episodes": 0.2222222222222222
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.0029114366087442567,
+          "mean_episodes": 0.4444444444444444
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.032648564775993295,
+          "mean_episodes": 1.6666666666666667
+        }
+      }
+    },
+    {
+      "threshold": 0.475,
+      "confirm_seconds": 30.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.0,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.014753152371956664,
+          "mean_episodes": 1.0
+        }
+      }
+    },
+    {
+      "threshold": 0.5,
+      "confirm_seconds": 3.0,
+      "val_state0_alarm_rate": 0.7777777777777778,
+      "val_state5_alarm_rate": 1.0,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.11111111111111105,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 7,
+          "alarm_rate": 0.7777777777777778,
+          "mean_alarm_fraction": 0.038973033692109735,
+          "mean_episodes": 4.222222222222222
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 9,
+          "alarm_rate": 1.0,
+          "mean_alarm_fraction": 0.05511863815966035,
+          "mean_episodes": 5.888888888888889
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.16666045390252218,
+          "mean_episodes": 12.0
+        }
+      }
+    },
+    {
+      "threshold": 0.5,
+      "confirm_seconds": 5.0,
+      "val_state0_alarm_rate": 0.7777777777777778,
+      "val_state5_alarm_rate": 0.8888888888888888,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.11111111111111105,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 7,
+          "alarm_rate": 0.7777777777777778,
+          "mean_alarm_fraction": 0.026968997974795954,
+          "mean_episodes": 3.4444444444444446
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.03936944149059841,
+          "mean_episodes": 4.0
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.13445410885991513,
+          "mean_episodes": 9.444444444444445
+        }
+      }
+    },
+    {
+      "threshold": 0.5,
+      "confirm_seconds": 8.0,
+      "val_state0_alarm_rate": 0.6666666666666666,
+      "val_state5_alarm_rate": 0.7777777777777778,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 6,
+          "alarm_rate": 0.6666666666666666,
+          "mean_alarm_fraction": 0.013113618175324996,
+          "mean_episodes": 2.111111111111111
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 7,
+          "alarm_rate": 0.7777777777777778,
+          "mean_alarm_fraction": 0.023167019947564874,
+          "mean_episodes": 2.7777777777777777
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.09717669660235331,
+          "mean_episodes": 7.333333333333333
+        }
+      }
+    },
+    {
+      "threshold": 0.5,
+      "confirm_seconds": 10.0,
+      "val_state0_alarm_rate": 0.5555555555555556,
+      "val_state5_alarm_rate": 0.6666666666666666,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.33333333333333326,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 5,
+          "alarm_rate": 0.5555555555555556,
+          "mean_alarm_fraction": 0.007118136712654488,
+          "mean_episodes": 1.2222222222222223
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 6,
+          "alarm_rate": 0.6666666666666666,
+          "mean_alarm_fraction": 0.014723749810111209,
+          "mean_episodes": 1.6666666666666667
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.07630682076161184,
+          "mean_episodes": 5.222222222222222
+        }
+      }
+    },
+    {
+      "threshold": 0.5,
+      "confirm_seconds": 15.0,
+      "val_state0_alarm_rate": 0.2222222222222222,
+      "val_state5_alarm_rate": 0.3333333333333333,
+      "val_state10_alarm_rate": 0.6666666666666666,
+      "val_youden": 0.4444444444444444,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.0017272570677881417,
+          "mean_episodes": 0.2222222222222222
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.007172864869642689,
+          "mean_episodes": 0.5555555555555556
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 6,
+          "alarm_rate": 0.6666666666666666,
+          "mean_alarm_fraction": 0.0486278205529941,
+          "mean_episodes": 2.6666666666666665
+        }
+      }
+    },
+    {
+      "threshold": 0.5,
+      "confirm_seconds": 20.0,
+      "val_state0_alarm_rate": 0.1111111111111111,
+      "val_state5_alarm_rate": 0.3333333333333333,
+      "val_state10_alarm_rate": 0.4444444444444444,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.00032108397951484207,
+          "mean_episodes": 0.1111111111111111
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.0029114366087442567,
+          "mean_episodes": 0.4444444444444444
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.032642552269980786,
+          "mean_episodes": 1.5555555555555556
+        }
+      }
+    },
+    {
+      "threshold": 0.5,
+      "confirm_seconds": 30.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.0,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.014753152371956664,
+          "mean_episodes": 1.0
+        }
+      }
+    },
+    {
+      "threshold": 0.525,
+      "confirm_seconds": 3.0,
+      "val_state0_alarm_rate": 0.7777777777777778,
+      "val_state5_alarm_rate": 1.0,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.11111111111111105,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 7,
+          "alarm_rate": 0.7777777777777778,
+          "mean_alarm_fraction": 0.03322486536942897,
+          "mean_episodes": 3.6666666666666665
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 9,
+          "alarm_rate": 1.0,
+          "mean_alarm_fraction": 0.04028022538035284,
+          "mean_episodes": 4.0
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.1512731068540653,
+          "mean_episodes": 10.555555555555555
+        }
+      }
+    },
+    {
+      "threshold": 0.525,
+      "confirm_seconds": 5.0,
+      "val_state0_alarm_rate": 0.7777777777777778,
+      "val_state5_alarm_rate": 0.8888888888888888,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.11111111111111105,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 7,
+          "alarm_rate": 0.7777777777777778,
+          "mean_alarm_fraction": 0.022672451409285782,
+          "mean_episodes": 3.111111111111111
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.02897530873916845,
+          "mean_episodes": 3.111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.12299403036944634,
+          "mean_episodes": 8.555555555555555
+        }
+      }
+    },
+    {
+      "threshold": 0.525,
+      "confirm_seconds": 8.0,
+      "val_state0_alarm_rate": 0.6666666666666666,
+      "val_state5_alarm_rate": 0.6666666666666666,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 6,
+          "alarm_rate": 0.6666666666666666,
+          "mean_alarm_fraction": 0.010715765591509108,
+          "mean_episodes": 1.5555555555555556
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 6,
+          "alarm_rate": 0.6666666666666666,
+          "mean_alarm_fraction": 0.01635093622897677,
+          "mean_episodes": 1.8888888888888888
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.08886076369262019,
+          "mean_episodes": 6.777777777777778
+        }
+      }
+    },
+    {
+      "threshold": 0.525,
+      "confirm_seconds": 10.0,
+      "val_state0_alarm_rate": 0.5555555555555556,
+      "val_state5_alarm_rate": 0.5555555555555556,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.33333333333333326,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 5,
+          "alarm_rate": 0.5555555555555556,
+          "mean_alarm_fraction": 0.006061718573270571,
+          "mean_episodes": 1.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 5,
+          "alarm_rate": 0.5555555555555556,
+          "mean_alarm_fraction": 0.01047423266938546,
+          "mean_episodes": 1.2222222222222223
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.06949702810185338,
+          "mean_episodes": 5.0
+        }
+      }
+    },
+    {
+      "threshold": 0.525,
+      "confirm_seconds": 15.0,
+      "val_state0_alarm_rate": 0.2222222222222222,
+      "val_state5_alarm_rate": 0.3333333333333333,
+      "val_state10_alarm_rate": 0.5555555555555556,
+      "val_youden": 0.33333333333333337,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.0013516320523936738,
+          "mean_episodes": 0.2222222222222222
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.005372425562451734,
+          "mean_episodes": 0.5555555555555556
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 5,
+          "alarm_rate": 0.5555555555555556,
+          "mean_alarm_fraction": 0.04315673570773306,
+          "mean_episodes": 2.5555555555555554
+        }
+      }
+    },
+    {
+      "threshold": 0.525,
+      "confirm_seconds": 20.0,
+      "val_state0_alarm_rate": 0.1111111111111111,
+      "val_state5_alarm_rate": 0.2222222222222222,
+      "val_state10_alarm_rate": 0.4444444444444444,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.00032108397951484207,
+          "mean_episodes": 0.1111111111111111
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.001110997301553302,
+          "mean_episodes": 0.3333333333333333
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.02843525325977992,
+          "mean_episodes": 1.4444444444444444
+        }
+      }
+    },
+    {
+      "threshold": 0.525,
+      "confirm_seconds": 30.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.0,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.013199547854632168,
+          "mean_episodes": 0.8888888888888888
+        }
+      }
+    },
+    {
+      "threshold": 0.55,
+      "confirm_seconds": 3.0,
+      "val_state0_alarm_rate": 0.7777777777777778,
+      "val_state5_alarm_rate": 0.8888888888888888,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.11111111111111105,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 7,
+          "alarm_rate": 0.7777777777777778,
+          "mean_alarm_fraction": 0.02561683140273016,
+          "mean_episodes": 3.4444444444444446
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.03137632005600735,
+          "mean_episodes": 3.3333333333333335
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.13961761416453344,
+          "mean_episodes": 10.333333333333334
+        }
+      }
+    },
+    {
+      "threshold": 0.55,
+      "confirm_seconds": 5.0,
+      "val_state0_alarm_rate": 0.7777777777777778,
+      "val_state5_alarm_rate": 0.7777777777777778,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.11111111111111105,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 7,
+          "alarm_rate": 0.7777777777777778,
+          "mean_alarm_fraction": 0.016254956631740314,
+          "mean_episodes": 2.6666666666666665
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 7,
+          "alarm_rate": 0.7777777777777778,
+          "mean_alarm_fraction": 0.021489158219546146,
+          "mean_episodes": 2.888888888888889
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.11220651126781572,
+          "mean_episodes": 8.333333333333334
+        }
+      }
+    },
+    {
+      "threshold": 0.55,
+      "confirm_seconds": 8.0,
+      "val_state0_alarm_rate": 0.6666666666666666,
+      "val_state5_alarm_rate": 0.5555555555555556,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 6,
+          "alarm_rate": 0.6666666666666666,
+          "mean_alarm_fraction": 0.006039907943927944,
+          "mean_episodes": 1.2222222222222223
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 5,
+          "alarm_rate": 0.5555555555555556,
+          "mean_alarm_fraction": 0.010903823854492286,
+          "mean_episodes": 1.2222222222222223
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.07910373012673082,
+          "mean_episodes": 6.444444444444445
+        }
+      }
+    },
+    {
+      "threshold": 0.55,
+      "confirm_seconds": 10.0,
+      "val_state0_alarm_rate": 0.5555555555555556,
+      "val_state5_alarm_rate": 0.4444444444444444,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.33333333333333326,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 5,
+          "alarm_rate": 0.5555555555555556,
+          "mean_alarm_fraction": 0.002385287767531853,
+          "mean_episodes": 0.6666666666666666
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.007098906879652438,
+          "mean_episodes": 0.6666666666666666
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.0606195621767914,
+          "mean_episodes": 4.444444444444445
+        }
+      }
+    },
+    {
+      "threshold": 0.55,
+      "confirm_seconds": 15.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.2222222222222222,
+      "val_state10_alarm_rate": 0.4444444444444444,
+      "val_youden": 0.4444444444444444,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.003707793446149436,
+          "mean_episodes": 0.4444444444444444
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.03821481718489154,
+          "mean_episodes": 2.4444444444444446
+        }
+      }
+    },
+    {
+      "threshold": 0.55,
+      "confirm_seconds": 20.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.4444444444444444,
+      "val_youden": 0.4444444444444444,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0003711608054189477,
+          "mean_episodes": 0.2222222222222222
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.024718989962525313,
+          "mean_episodes": 1.4444444444444444
+        }
+      }
+    },
+    {
+      "threshold": 0.55,
+      "confirm_seconds": 30.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.0,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.010097500296784917,
+          "mean_episodes": 0.7777777777777778
+        }
+      }
+    },
+    {
+      "threshold": 0.575,
+      "confirm_seconds": 3.0,
+      "val_state0_alarm_rate": 0.7777777777777778,
+      "val_state5_alarm_rate": 0.6666666666666666,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.11111111111111105,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 7,
+          "alarm_rate": 0.7777777777777778,
+          "mean_alarm_fraction": 0.019597003735995898,
+          "mean_episodes": 2.7777777777777777
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 6,
+          "alarm_rate": 0.6666666666666666,
+          "mean_alarm_fraction": 0.024800861518240833,
+          "mean_episodes": 2.5555555555555554
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.12459294321625464,
+          "mean_episodes": 10.0
+        }
+      }
+    },
+    {
+      "threshold": 0.575,
+      "confirm_seconds": 5.0,
+      "val_state0_alarm_rate": 0.7777777777777778,
+      "val_state5_alarm_rate": 0.6666666666666666,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.11111111111111105,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 7,
+          "alarm_rate": 0.7777777777777778,
+          "mean_alarm_fraction": 0.011649803009250653,
+          "mean_episodes": 2.4444444444444446
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 6,
+          "alarm_rate": 0.6666666666666666,
+          "mean_alarm_fraction": 0.017177476598687385,
+          "mean_episodes": 2.2222222222222223
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.09828516554277937,
+          "mean_episodes": 8.0
+        }
+      }
+    },
+    {
+      "threshold": 0.575,
+      "confirm_seconds": 8.0,
+      "val_state0_alarm_rate": 0.4444444444444444,
+      "val_state5_alarm_rate": 0.5555555555555556,
+      "val_state10_alarm_rate": 0.7777777777777778,
+      "val_youden": 0.33333333333333337,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.0031850476783287928,
+          "mean_episodes": 0.6666666666666666
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 5,
+          "alarm_rate": 0.5555555555555556,
+          "mean_alarm_fraction": 0.008383208824424952,
+          "mean_episodes": 1.1111111111111112
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 7,
+          "alarm_rate": 0.7777777777777778,
+          "mean_alarm_fraction": 0.0672422074447576,
+          "mean_episodes": 5.666666666666667
+        }
+      }
+    },
+    {
+      "threshold": 0.575,
+      "confirm_seconds": 10.0,
+      "val_state0_alarm_rate": 0.2222222222222222,
+      "val_state5_alarm_rate": 0.4444444444444444,
+      "val_state10_alarm_rate": 0.6666666666666666,
+      "val_youden": 0.4444444444444444,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.00132936043057181,
+          "mean_episodes": 0.3333333333333333
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.004938379711023292,
+          "mean_episodes": 0.6666666666666666
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 6,
+          "alarm_rate": 0.6666666666666666,
+          "mean_alarm_fraction": 0.05200052529513836,
+          "mean_episodes": 3.2222222222222223
+        }
+      }
+    },
+    {
+      "threshold": 0.575,
+      "confirm_seconds": 15.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.2222222222222222,
+      "val_state10_alarm_rate": 0.4444444444444444,
+      "val_youden": 0.4444444444444444,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.0020873980696775774,
+          "mean_episodes": 0.3333333333333333
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.035521842874237444,
+          "mean_episodes": 2.0
+        }
+      }
+    },
+    {
+      "threshold": 0.575,
+      "confirm_seconds": 20.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.4444444444444444,
+      "val_youden": 0.4444444444444444,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0003711608054189477,
+          "mean_episodes": 0.2222222222222222
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.02440930135442076,
+          "mean_episodes": 1.3333333333333333
+        }
+      }
+    },
+    {
+      "threshold": 0.575,
+      "confirm_seconds": 30.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.0,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.010097500296784917,
+          "mean_episodes": 0.7777777777777778
+        }
+      }
+    },
+    {
+      "threshold": 0.6,
+      "confirm_seconds": 3.0,
+      "val_state0_alarm_rate": 0.6666666666666666,
+      "val_state5_alarm_rate": 0.6666666666666666,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 6,
+          "alarm_rate": 0.6666666666666666,
+          "mean_alarm_fraction": 0.014227861662378237,
+          "mean_episodes": 1.8888888888888888
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 6,
+          "alarm_rate": 0.6666666666666666,
+          "mean_alarm_fraction": 0.02122390536271817,
+          "mean_episodes": 2.6666666666666665
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.1100909905481075,
+          "mean_episodes": 8.666666666666666
+        }
+      }
+    },
+    {
+      "threshold": 0.6,
+      "confirm_seconds": 5.0,
+      "val_state0_alarm_rate": 0.6666666666666666,
+      "val_state5_alarm_rate": 0.6666666666666666,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 6,
+          "alarm_rate": 0.6666666666666666,
+          "mean_alarm_fraction": 0.008604912416365235,
+          "mean_episodes": 1.7777777777777777
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 6,
+          "alarm_rate": 0.6666666666666666,
+          "mean_alarm_fraction": 0.013301050158611251,
+          "mean_episodes": 2.3333333333333335
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.08751798652915148,
+          "mean_episodes": 6.777777777777778
+        }
+      }
+    },
+    {
+      "threshold": 0.6,
+      "confirm_seconds": 8.0,
+      "val_state0_alarm_rate": 0.3333333333333333,
+      "val_state5_alarm_rate": 0.5555555555555556,
+      "val_state10_alarm_rate": 0.7777777777777778,
+      "val_youden": 0.4444444444444445,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.0026787577269180673,
+          "mean_episodes": 0.4444444444444444
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 5,
+          "alarm_rate": 0.5555555555555556,
+          "mean_alarm_fraction": 0.005066433306831952,
+          "mean_episodes": 1.0
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 7,
+          "alarm_rate": 0.7777777777777778,
+          "mean_alarm_fraction": 0.06324511316607549,
+          "mean_episodes": 4.777777777777778
+        }
+      }
+    },
+    {
+      "threshold": 0.6,
+      "confirm_seconds": 10.0,
+      "val_state0_alarm_rate": 0.2222222222222222,
+      "val_state5_alarm_rate": 0.4444444444444444,
+      "val_state10_alarm_rate": 0.5555555555555556,
+      "val_youden": 0.33333333333333337,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.00132936043057181,
+          "mean_episodes": 0.3333333333333333
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.002270372681305442,
+          "mean_episodes": 0.4444444444444444
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 5,
+          "alarm_rate": 0.5555555555555556,
+          "mean_alarm_fraction": 0.05029386413882375,
+          "mean_episodes": 2.888888888888889
+        }
+      }
+    },
+    {
+      "threshold": 0.6,
+      "confirm_seconds": 15.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.4444444444444444,
+      "val_youden": 0.4444444444444444,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0010928623715113462,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.03467961618966042,
+          "mean_episodes": 1.8888888888888888
+        }
+      }
+    },
+    {
+      "threshold": 0.6,
+      "confirm_seconds": 20.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.4444444444444444,
+      "val_youden": 0.4444444444444444,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.00032992071592795357,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.02409961274631621,
+          "mean_episodes": 1.3333333333333333
+        }
+      }
+    },
+    {
+      "threshold": 0.6,
+      "confirm_seconds": 30.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.0,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.010092338819983174,
+          "mean_episodes": 0.6666666666666666
+        }
+      }
+    },
+    {
+      "threshold": 0.625,
+      "confirm_seconds": 3.0,
+      "val_state0_alarm_rate": 0.6666666666666666,
+      "val_state5_alarm_rate": 0.6666666666666666,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 6,
+          "alarm_rate": 0.6666666666666666,
+          "mean_alarm_fraction": 0.010420316502401137,
+          "mean_episodes": 1.7777777777777777
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 6,
+          "alarm_rate": 0.6666666666666666,
+          "mean_alarm_fraction": 0.017364578248175194,
+          "mean_episodes": 2.2222222222222223
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.09866337284410147,
+          "mean_episodes": 7.666666666666667
+        }
+      }
+    },
+    {
+      "threshold": 0.625,
+      "confirm_seconds": 5.0,
+      "val_state0_alarm_rate": 0.5555555555555556,
+      "val_state5_alarm_rate": 0.6666666666666666,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.33333333333333326,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 5,
+          "alarm_rate": 0.5555555555555556,
+          "mean_alarm_fraction": 0.005637803263635098,
+          "mean_episodes": 1.3333333333333333
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 6,
+          "alarm_rate": 0.6666666666666666,
+          "mean_alarm_fraction": 0.011014470276695545,
+          "mean_episodes": 1.7777777777777777
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.07896019856872226,
+          "mean_episodes": 5.888888888888889
+        }
+      }
+    },
+    {
+      "threshold": 0.625,
+      "confirm_seconds": 8.0,
+      "val_state0_alarm_rate": 0.2222222222222222,
+      "val_state5_alarm_rate": 0.5555555555555556,
+      "val_state10_alarm_rate": 0.5555555555555556,
+      "val_youden": 0.33333333333333337,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.0016536189550430645,
+          "mean_episodes": 0.3333333333333333
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 5,
+          "alarm_rate": 0.5555555555555556,
+          "mean_alarm_fraction": 0.004685725400648263,
+          "mean_episodes": 0.7777777777777778
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 5,
+          "alarm_rate": 0.5555555555555556,
+          "mean_alarm_fraction": 0.05717155386777041,
+          "mean_episodes": 4.222222222222222
+        }
+      }
+    },
+    {
+      "threshold": 0.625,
+      "confirm_seconds": 10.0,
+      "val_state0_alarm_rate": 0.1111111111111111,
+      "val_state5_alarm_rate": 0.4444444444444444,
+      "val_state10_alarm_rate": 0.5555555555555556,
+      "val_youden": 0.4444444444444445,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0006421679590296841,
+          "mean_episodes": 0.1111111111111111
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.002270372681305442,
+          "mean_episodes": 0.4444444444444444
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 5,
+          "alarm_rate": 0.5555555555555556,
+          "mean_alarm_fraction": 0.04528070936803265,
+          "mean_episodes": 2.5555555555555554
+        }
+      }
+    },
+    {
+      "threshold": 0.625,
+      "confirm_seconds": 15.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.4444444444444444,
+      "val_youden": 0.4444444444444444,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0010928623715113462,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.031172018438282253,
+          "mean_episodes": 1.6666666666666667
+        }
+      }
+    },
+    {
+      "threshold": 0.625,
+      "confirm_seconds": 20.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.00032992071592795357,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.02302881161693589,
+          "mean_episodes": 1.1111111111111112
+        }
+      }
+    },
+    {
+      "threshold": 0.625,
+      "confirm_seconds": 30.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.0,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.010092338819983174,
+          "mean_episodes": 0.6666666666666666
+        }
+      }
+    },
+    {
+      "threshold": 0.65,
+      "confirm_seconds": 3.0,
+      "val_state0_alarm_rate": 0.4444444444444444,
+      "val_state5_alarm_rate": 0.6666666666666666,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.4444444444444444,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.0077127355506814215,
+          "mean_episodes": 1.1111111111111112
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 6,
+          "alarm_rate": 0.6666666666666666,
+          "mean_alarm_fraction": 0.014862916582250592,
+          "mean_episodes": 2.2222222222222223
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.09420934274317032,
+          "mean_episodes": 7.666666666666667
+        }
+      }
+    },
+    {
+      "threshold": 0.65,
+      "confirm_seconds": 5.0,
+      "val_state0_alarm_rate": 0.4444444444444444,
+      "val_state5_alarm_rate": 0.5555555555555556,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.4444444444444444,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.004475000715766488,
+          "mean_episodes": 1.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 5,
+          "alarm_rate": 0.5555555555555556,
+          "mean_alarm_fraction": 0.009027067172056598,
+          "mean_episodes": 1.4444444444444444
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.07464304128894032,
+          "mean_episodes": 5.777777777777778
+        }
+      }
+    },
+    {
+      "threshold": 0.65,
+      "confirm_seconds": 8.0,
+      "val_state0_alarm_rate": 0.2222222222222222,
+      "val_state5_alarm_rate": 0.4444444444444444,
+      "val_state10_alarm_rate": 0.5555555555555556,
+      "val_youden": 0.33333333333333337,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.0013325349755282225,
+          "mean_episodes": 0.2222222222222222
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.003946863111218642,
+          "mean_episodes": 0.5555555555555556
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 5,
+          "alarm_rate": 0.5555555555555556,
+          "mean_alarm_fraction": 0.053379385063195395,
+          "mean_episodes": 4.111111111111111
+        }
+      }
+    },
+    {
+      "threshold": 0.65,
+      "confirm_seconds": 10.0,
+      "val_state0_alarm_rate": 0.1111111111111111,
+      "val_state5_alarm_rate": 0.3333333333333333,
+      "val_state10_alarm_rate": 0.5555555555555556,
+      "val_youden": 0.4444444444444445,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0006421679590296841,
+          "mean_episodes": 0.1111111111111111
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.0022466992795559778,
+          "mean_episodes": 0.3333333333333333
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 5,
+          "alarm_rate": 0.5555555555555556,
+          "mean_alarm_fraction": 0.041849290924208,
+          "mean_episodes": 2.2222222222222223
+        }
+      }
+    },
+    {
+      "threshold": 0.65,
+      "confirm_seconds": 15.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0010928623715113462,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.02988506474143593,
+          "mean_episodes": 1.4444444444444444
+        }
+      }
+    },
+    {
+      "threshold": 0.65,
+      "confirm_seconds": 20.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.00032992071592795357,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.02209974579262224,
+          "mean_episodes": 1.1111111111111112
+        }
+      }
+    },
+    {
+      "threshold": 0.65,
+      "confirm_seconds": 30.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.0,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.01008717734318143,
+          "mean_episodes": 0.5555555555555556
+        }
+      }
+    },
+    {
+      "threshold": 0.675,
+      "confirm_seconds": 3.0,
+      "val_state0_alarm_rate": 0.4444444444444444,
+      "val_state5_alarm_rate": 0.6666666666666666,
+      "val_state10_alarm_rate": 0.8888888888888888,
+      "val_youden": 0.4444444444444444,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.006662659389708277,
+          "mean_episodes": 0.8888888888888888
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 6,
+          "alarm_rate": 0.6666666666666666,
+          "mean_alarm_fraction": 0.012532513862342977,
+          "mean_episodes": 1.6666666666666667
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 8,
+          "alarm_rate": 0.8888888888888888,
+          "mean_alarm_fraction": 0.08593791042650302,
+          "mean_episodes": 6.555555555555555
+        }
+      }
+    },
+    {
+      "threshold": 0.675,
+      "confirm_seconds": 5.0,
+      "val_state0_alarm_rate": 0.4444444444444444,
+      "val_state5_alarm_rate": 0.5555555555555556,
+      "val_state10_alarm_rate": 0.7777777777777778,
+      "val_youden": 0.33333333333333337,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.003935519397785431,
+          "mean_episodes": 0.8888888888888888
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 5,
+          "alarm_rate": 0.5555555555555556,
+          "mean_alarm_fraction": 0.008126847518461119,
+          "mean_episodes": 1.1111111111111112
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 7,
+          "alarm_rate": 0.7777777777777778,
+          "mean_alarm_fraction": 0.0695355324156913,
+          "mean_episodes": 4.888888888888889
+        }
+      }
+    },
+    {
+      "threshold": 0.675,
+      "confirm_seconds": 8.0,
+      "val_state0_alarm_rate": 0.2222222222222222,
+      "val_state5_alarm_rate": 0.4444444444444444,
+      "val_state10_alarm_rate": 0.5555555555555556,
+      "val_youden": 0.33333333333333337,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.0013325349755282225,
+          "mean_episodes": 0.2222222222222222
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.003946863111218642,
+          "mean_episodes": 0.5555555555555556
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 5,
+          "alarm_rate": 0.5555555555555556,
+          "mean_alarm_fraction": 0.05045164253557591,
+          "mean_episodes": 3.4444444444444446
+        }
+      }
+    },
+    {
+      "threshold": 0.675,
+      "confirm_seconds": 10.0,
+      "val_state0_alarm_rate": 0.1111111111111111,
+      "val_state5_alarm_rate": 0.3333333333333333,
+      "val_state10_alarm_rate": 0.4444444444444444,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0006421679590296841,
+          "mean_episodes": 0.1111111111111111
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.0022466992795559778,
+          "mean_episodes": 0.3333333333333333
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.04094348861319363,
+          "mean_episodes": 2.0
+        }
+      }
+    },
+    {
+      "threshold": 0.675,
+      "confirm_seconds": 15.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0010928623715113462,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.029575376133331374,
+          "mean_episodes": 1.4444444444444444
+        }
+      }
+    },
+    {
+      "threshold": 0.675,
+      "confirm_seconds": 20.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.00032992071592795357,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.02179005718451769,
+          "mean_episodes": 1.1111111111111112
+        }
+      }
+    },
+    {
+      "threshold": 0.675,
+      "confirm_seconds": 30.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.0,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.01008717734318143,
+          "mean_episodes": 0.5555555555555556
+        }
+      }
+    },
+    {
+      "threshold": 0.7,
+      "confirm_seconds": 3.0,
+      "val_state0_alarm_rate": 0.4444444444444444,
+      "val_state5_alarm_rate": 0.6666666666666666,
+      "val_state10_alarm_rate": 0.7777777777777778,
+      "val_youden": 0.33333333333333337,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.003822521812669075,
+          "mean_episodes": 0.7777777777777778
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 6,
+          "alarm_rate": 0.6666666666666666,
+          "mean_alarm_fraction": 0.009651810970837449,
+          "mean_episodes": 1.2222222222222223
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 7,
+          "alarm_rate": 0.7777777777777778,
+          "mean_alarm_fraction": 0.07922974894132839,
+          "mean_episodes": 5.444444444444445
+        }
+      }
+    },
+    {
+      "threshold": 0.7,
+      "confirm_seconds": 5.0,
+      "val_state0_alarm_rate": 0.3333333333333333,
+      "val_state5_alarm_rate": 0.5555555555555556,
+      "val_state10_alarm_rate": 0.5555555555555556,
+      "val_youden": 0.22222222222222227,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.0021111377083409683,
+          "mean_episodes": 0.4444444444444444
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 5,
+          "alarm_rate": 0.5555555555555556,
+          "mean_alarm_fraction": 0.00650645214198926,
+          "mean_episodes": 0.7777777777777778
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 5,
+          "alarm_rate": 0.5555555555555556,
+          "mean_alarm_fraction": 0.06549196138092642,
+          "mean_episodes": 4.333333333333333
+        }
+      }
+    },
+    {
+      "threshold": 0.7,
+      "confirm_seconds": 8.0,
+      "val_state0_alarm_rate": 0.1111111111111111,
+      "val_state5_alarm_rate": 0.4444444444444444,
+      "val_state10_alarm_rate": 0.5555555555555556,
+      "val_youden": 0.4444444444444445,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.00036928303698369614,
+          "mean_episodes": 0.1111111111111111
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.0035867752497804515,
+          "mean_episodes": 0.5555555555555556
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 5,
+          "alarm_rate": 0.5555555555555556,
+          "mean_alarm_fraction": 0.048755739213551114,
+          "mean_episodes": 3.2222222222222223
+        }
+      }
+    },
+    {
+      "threshold": 0.7,
+      "confirm_seconds": 10.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.2222222222222222,
+      "val_state10_alarm_rate": 0.4444444444444444,
+      "val_youden": 0.4444444444444444,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.0018866114181177868,
+          "mean_episodes": 0.2222222222222222
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.03996908601266955,
+          "mean_episodes": 1.8888888888888888
+        }
+      }
+    },
+    {
+      "threshold": 0.7,
+      "confirm_seconds": 15.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0010928623715113462,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.029420531829279103,
+          "mean_episodes": 1.3333333333333333
+        }
+      }
+    },
+    {
+      "threshold": 0.7,
+      "confirm_seconds": 20.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.00032992071592795357,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.02179005718451769,
+          "mean_episodes": 1.1111111111111112
+        }
+      }
+    },
+    {
+      "threshold": 0.7,
+      "confirm_seconds": 30.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.0,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.01008717734318143,
+          "mean_episodes": 0.5555555555555556
+        }
+      }
+    },
+    {
+      "threshold": 0.725,
+      "confirm_seconds": 3.0,
+      "val_state0_alarm_rate": 0.4444444444444444,
+      "val_state5_alarm_rate": 0.6666666666666666,
+      "val_state10_alarm_rate": 0.6666666666666666,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.0028539184744659682,
+          "mean_episodes": 0.4444444444444444
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 6,
+          "alarm_rate": 0.6666666666666666,
+          "mean_alarm_fraction": 0.00784331742392086,
+          "mean_episodes": 0.7777777777777778
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 6,
+          "alarm_rate": 0.6666666666666666,
+          "mean_alarm_fraction": 0.07279389101536622,
+          "mean_episodes": 4.777777777777778
+        }
+      }
+    },
+    {
+      "threshold": 0.725,
+      "confirm_seconds": 5.0,
+      "val_state0_alarm_rate": 0.3333333333333333,
+      "val_state5_alarm_rate": 0.5555555555555556,
+      "val_state10_alarm_rate": 0.4444444444444444,
+      "val_youden": 0.1111111111111111,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.0016295117390687053,
+          "mean_episodes": 0.3333333333333333
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 5,
+          "alarm_rate": 0.5555555555555556,
+          "mean_alarm_fraction": 0.005603093441982639,
+          "mean_episodes": 0.6666666666666666
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.060848022504156635,
+          "mean_episodes": 3.888888888888889
+        }
+      }
+    },
+    {
+      "threshold": 0.725,
+      "confirm_seconds": 8.0,
+      "val_state0_alarm_rate": 0.1111111111111111,
+      "val_state5_alarm_rate": 0.3333333333333333,
+      "val_state10_alarm_rate": 0.4444444444444444,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.00036928303698369614,
+          "mean_episodes": 0.1111111111111111
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.0028634604804929267,
+          "mean_episodes": 0.3333333333333333
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.04651166584344296,
+          "mean_episodes": 2.6666666666666665
+        }
+      }
+    },
+    {
+      "threshold": 0.725,
+      "confirm_seconds": 10.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.2222222222222222,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.0018866114181177868,
+          "mean_episodes": 0.2222222222222222
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.039635537177773544,
+          "mean_episodes": 1.6666666666666667
+        }
+      }
+    },
+    {
+      "threshold": 0.725,
+      "confirm_seconds": 15.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0010928623715113462,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.029420531829279103,
+          "mean_episodes": 1.3333333333333333
+        }
+      }
+    },
+    {
+      "threshold": 0.725,
+      "confirm_seconds": 20.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.00032992071592795357,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.02179005718451769,
+          "mean_episodes": 1.1111111111111112
+        }
+      }
+    },
+    {
+      "threshold": 0.725,
+      "confirm_seconds": 30.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.0,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.01008717734318143,
+          "mean_episodes": 0.5555555555555556
+        }
+      }
+    },
+    {
+      "threshold": 0.75,
+      "confirm_seconds": 3.0,
+      "val_state0_alarm_rate": 0.3333333333333333,
+      "val_state5_alarm_rate": 0.5555555555555556,
+      "val_state10_alarm_rate": 0.5555555555555556,
+      "val_youden": 0.22222222222222227,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.0023198787555672434,
+          "mean_episodes": 0.3333333333333333
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 5,
+          "alarm_rate": 0.5555555555555556,
+          "mean_alarm_fraction": 0.005459364653861257,
+          "mean_episodes": 0.5555555555555556
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 5,
+          "alarm_rate": 0.5555555555555556,
+          "mean_alarm_fraction": 0.06524683790131475,
+          "mean_episodes": 4.222222222222222
+        }
+      }
+    },
+    {
+      "threshold": 0.75,
+      "confirm_seconds": 5.0,
+      "val_state0_alarm_rate": 0.3333333333333333,
+      "val_state5_alarm_rate": 0.3333333333333333,
+      "val_state10_alarm_rate": 0.4444444444444444,
+      "val_youden": 0.1111111111111111,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.0012656703011673428,
+          "mean_episodes": 0.3333333333333333
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.004084425742793106,
+          "mean_episodes": 0.3333333333333333
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.05467738676436024,
+          "mean_episodes": 3.5555555555555554
+        }
+      }
+    },
+    {
+      "threshold": 0.75,
+      "confirm_seconds": 8.0,
+      "val_state0_alarm_rate": 0.1111111111111111,
+      "val_state5_alarm_rate": 0.2222222222222222,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.00036928303698369614,
+          "mean_episodes": 0.1111111111111111
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.002535502582088135,
+          "mean_episodes": 0.2222222222222222
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.04246014994262177,
+          "mean_episodes": 2.3333333333333335
+        }
+      }
+    },
+    {
+      "threshold": 0.75,
+      "confirm_seconds": 10.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0018661140494674873,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.036311967215675894,
+          "mean_episodes": 1.5555555555555556
+        }
+      }
+    },
+    {
+      "threshold": 0.75,
+      "confirm_seconds": 15.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0010928623715113462,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.026807012635811412,
+          "mean_episodes": 1.3333333333333333
+        }
+      }
+    },
+    {
+      "threshold": 0.75,
+      "confirm_seconds": 20.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.00032992071592795357,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.01917653799105,
+          "mean_episodes": 0.8888888888888888
+        }
+      }
+    },
+    {
+      "threshold": 0.75,
+      "confirm_seconds": 30.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.0,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.01008717734318143,
+          "mean_episodes": 0.5555555555555556
+        }
+      }
+    },
+    {
+      "threshold": 0.775,
+      "confirm_seconds": 3.0,
+      "val_state0_alarm_rate": 0.3333333333333333,
+      "val_state5_alarm_rate": 0.3333333333333333,
+      "val_state10_alarm_rate": 0.5555555555555556,
+      "val_youden": 0.22222222222222227,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.0023198787555672434,
+          "mean_episodes": 0.3333333333333333
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.005117041183263087,
+          "mean_episodes": 0.3333333333333333
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 5,
+          "alarm_rate": 0.5555555555555556,
+          "mean_alarm_fraction": 0.061714912715716524,
+          "mean_episodes": 3.6666666666666665
+        }
+      }
+    },
+    {
+      "threshold": 0.775,
+      "confirm_seconds": 5.0,
+      "val_state0_alarm_rate": 0.3333333333333333,
+      "val_state5_alarm_rate": 0.3333333333333333,
+      "val_state10_alarm_rate": 0.4444444444444444,
+      "val_youden": 0.1111111111111111,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.0012656703011673428,
+          "mean_episodes": 0.3333333333333333
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.004084425742793106,
+          "mean_episodes": 0.3333333333333333
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.052660576398996434,
+          "mean_episodes": 3.111111111111111
+        }
+      }
+    },
+    {
+      "threshold": 0.775,
+      "confirm_seconds": 8.0,
+      "val_state0_alarm_rate": 0.1111111111111111,
+      "val_state5_alarm_rate": 0.2222222222222222,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.00036928303698369614,
+          "mean_episodes": 0.1111111111111111
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.002535502582088135,
+          "mean_episodes": 0.2222222222222222
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.04148574734209768,
+          "mean_episodes": 2.3333333333333335
+        }
+      }
+    },
+    {
+      "threshold": 0.775,
+      "confirm_seconds": 10.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0018661140494674873,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.03533756461515181,
+          "mean_episodes": 1.5555555555555556
+        }
+      }
+    },
+    {
+      "threshold": 0.775,
+      "confirm_seconds": 15.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0010928623715113462,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.026010122727444823,
+          "mean_episodes": 1.2222222222222223
+        }
+      }
+    },
+    {
+      "threshold": 0.775,
+      "confirm_seconds": 20.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.00032992071592795357,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.018557160774840896,
+          "mean_episodes": 0.7777777777777778
+        }
+      }
+    },
+    {
+      "threshold": 0.775,
+      "confirm_seconds": 30.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.0,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.00977748873507688,
+          "mean_episodes": 0.5555555555555556
+        }
+      }
+    },
+    {
+      "threshold": 0.8,
+      "confirm_seconds": 3.0,
+      "val_state0_alarm_rate": 0.2222222222222222,
+      "val_state5_alarm_rate": 0.3333333333333333,
+      "val_state10_alarm_rate": 0.5555555555555556,
+      "val_youden": 0.33333333333333337,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.0017741165987151997,
+          "mean_episodes": 0.2222222222222222
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.005117041183263087,
+          "mean_episodes": 0.3333333333333333
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 5,
+          "alarm_rate": 0.5555555555555556,
+          "mean_alarm_fraction": 0.059654745945218086,
+          "mean_episodes": 3.3333333333333335
+        }
+      }
+    },
+    {
+      "threshold": 0.8,
+      "confirm_seconds": 5.0,
+      "val_state0_alarm_rate": 0.2222222222222222,
+      "val_state5_alarm_rate": 0.3333333333333333,
+      "val_state10_alarm_rate": 0.4444444444444444,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.0010837495822166613,
+          "mean_episodes": 0.2222222222222222
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.004084425742793106,
+          "mean_episodes": 0.3333333333333333
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.051345642659024714,
+          "mean_episodes": 2.888888888888889
+        }
+      }
+    },
+    {
+      "threshold": 0.8,
+      "confirm_seconds": 8.0,
+      "val_state0_alarm_rate": 0.1111111111111111,
+      "val_state5_alarm_rate": 0.2222222222222222,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.00036928303698369614,
+          "mean_episodes": 0.1111111111111111
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.002535502582088135,
+          "mean_episodes": 0.2222222222222222
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.04046600796536318,
+          "mean_episodes": 2.2222222222222223
+        }
+      }
+    },
+    {
+      "threshold": 0.8,
+      "confirm_seconds": 10.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0018661140494674873,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.03462751384652186,
+          "mean_episodes": 1.5555555555555556
+        }
+      }
+    },
+    {
+      "threshold": 0.8,
+      "confirm_seconds": 15.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0010928623715113462,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.025300071958814865,
+          "mean_episodes": 1.2222222222222223
+        }
+      }
+    },
+    {
+      "threshold": 0.8,
+      "confirm_seconds": 20.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.00032992071592795357,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.018557160774840896,
+          "mean_episodes": 0.7777777777777778
+        }
+      }
+    },
+    {
+      "threshold": 0.8,
+      "confirm_seconds": 30.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.0,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.00977748873507688,
+          "mean_episodes": 0.5555555555555556
+        }
+      }
+    },
+    {
+      "threshold": 0.825,
+      "confirm_seconds": 3.0,
+      "val_state0_alarm_rate": 0.2222222222222222,
+      "val_state5_alarm_rate": 0.3333333333333333,
+      "val_state10_alarm_rate": 0.4444444444444444,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.0014530326192003576,
+          "mean_episodes": 0.2222222222222222
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.004074115720420358,
+          "mean_episodes": 0.3333333333333333
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.058464785902422066,
+          "mean_episodes": 3.3333333333333335
+        }
+      }
+    },
+    {
+      "threshold": 0.825,
+      "confirm_seconds": 5.0,
+      "val_state0_alarm_rate": 0.1111111111111111,
+      "val_state5_alarm_rate": 0.3333333333333333,
+      "val_state10_alarm_rate": 0.4444444444444444,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0009232075924592404,
+          "mean_episodes": 0.1111111111111111
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.003041500279950376,
+          "mean_episodes": 0.3333333333333333
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.05002636918849933,
+          "mean_episodes": 3.0
+        }
+      }
+    },
+    {
+      "threshold": 0.825,
+      "confirm_seconds": 8.0,
+      "val_state0_alarm_rate": 0.1111111111111111,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.00036928303698369614,
+          "mean_episodes": 0.1111111111111111
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0018558040270947387,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.038682201582680965,
+          "mean_episodes": 2.3333333333333335
+        }
+      }
+    },
+    {
+      "threshold": 0.825,
+      "confirm_seconds": 10.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0015465033559122824,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.0325340188557351,
+          "mean_episodes": 1.6666666666666667
+        }
+      }
+    },
+    {
+      "threshold": 0.825,
+      "confirm_seconds": 15.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0007732516779561412,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.022432355447766724,
+          "mean_episodes": 1.3333333333333333
+        }
+      }
+    },
+    {
+      "threshold": 0.825,
+      "confirm_seconds": 20.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 1.0310022372748549e-05,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.01553459995974048,
+          "mean_episodes": 0.6666666666666666
+        }
+      }
+    },
+    {
+      "threshold": 0.825,
+      "confirm_seconds": 30.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.0,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.008298209483697475,
+          "mean_episodes": 0.4444444444444444
+        }
+      }
+    },
+    {
+      "threshold": 0.85,
+      "confirm_seconds": 3.0,
+      "val_state0_alarm_rate": 0.1111111111111111,
+      "val_state5_alarm_rate": 0.3333333333333333,
+      "val_state10_alarm_rate": 0.4444444444444444,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0012924906294429364,
+          "mean_episodes": 0.1111111111111111
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.004074115720420358,
+          "mean_episodes": 0.3333333333333333
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 4,
+          "alarm_rate": 0.4444444444444444,
+          "mean_alarm_fraction": 0.054863807633089276,
+          "mean_episodes": 3.111111111111111
+        }
+      }
+    },
+    {
+      "threshold": 0.85,
+      "confirm_seconds": 5.0,
+      "val_state0_alarm_rate": 0.1111111111111111,
+      "val_state5_alarm_rate": 0.3333333333333333,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0009232075924592404,
+          "mean_episodes": 0.1111111111111111
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.003041500279950376,
+          "mean_episodes": 0.3333333333333333
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.04687907768177447,
+          "mean_episodes": 2.888888888888889
+        }
+      }
+    },
+    {
+      "threshold": 0.85,
+      "confirm_seconds": 8.0,
+      "val_state0_alarm_rate": 0.1111111111111111,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.00036928303698369614,
+          "mean_episodes": 0.1111111111111111
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0018558040270947387,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.03561430399137012,
+          "mean_episodes": 2.3333333333333335
+        }
+      }
+    },
+    {
+      "threshold": 0.85,
+      "confirm_seconds": 10.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0015465033559122824,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.029391795998479162,
+          "mean_episodes": 1.6666666666666667
+        }
+      }
+    },
+    {
+      "threshold": 0.85,
+      "confirm_seconds": 15.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0007732516779561412,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.019467645282668276,
+          "mean_episodes": 1.2222222222222223
+        }
+      }
+    },
+    {
+      "threshold": 0.85,
+      "confirm_seconds": 20.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 1.0310022372748549e-05,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.013366779703008626,
+          "mean_episodes": 0.5555555555555556
+        }
+      }
+    },
+    {
+      "threshold": 0.85,
+      "confirm_seconds": 30.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.0,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.007983359398791183,
+          "mean_episodes": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "threshold": 0.875,
+      "confirm_seconds": 3.0,
+      "val_state0_alarm_rate": 0.1111111111111111,
+      "val_state5_alarm_rate": 0.2222222222222222,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0005539245554755443,
+          "mean_episodes": 0.1111111111111111
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.0025552947244599673,
+          "mean_episodes": 0.2222222222222222
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.053450707965535305,
+          "mean_episodes": 2.888888888888889
+        }
+      }
+    },
+    {
+      "threshold": 0.875,
+      "confirm_seconds": 5.0,
+      "val_state0_alarm_rate": 0.1111111111111111,
+      "val_state5_alarm_rate": 0.2222222222222222,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.00018464151849184807,
+          "mean_episodes": 0.1111111111111111
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.0018827671454281773,
+          "mean_episodes": 0.2222222222222222
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.04582840746401176,
+          "mean_episodes": 2.888888888888889
+        }
+      }
+    },
+    {
+      "threshold": 0.875,
+      "confirm_seconds": 8.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0012372026847298258,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.03499492677516102,
+          "mean_episodes": 2.3333333333333335
+        }
+      }
+    },
+    {
+      "threshold": 0.875,
+      "confirm_seconds": 10.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0009279020135473694,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.028772418782270062,
+          "mean_episodes": 1.6666666666666667
+        }
+      }
+    },
+    {
+      "threshold": 0.875,
+      "confirm_seconds": 15.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.00015465033559122822,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.01900311237051145,
+          "mean_episodes": 1.1111111111111112
+        }
+      }
+    },
+    {
+      "threshold": 0.875,
+      "confirm_seconds": 20.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.0,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.013057091094904074,
+          "mean_episodes": 0.4444444444444444
+        }
+      }
+    },
+    {
+      "threshold": 0.875,
+      "confirm_seconds": 30.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.0,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.007983359398791183,
+          "mean_episodes": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "threshold": 0.9,
+      "confirm_seconds": 3.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0017011536915035104,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.05160521652016689,
+          "mean_episodes": 2.888888888888889
+        }
+      }
+    },
+    {
+      "threshold": 0.9,
+      "confirm_seconds": 5.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.001391853020321054,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.04398291601864337,
+          "mean_episodes": 2.888888888888889
+        }
+      }
+    },
+    {
+      "threshold": 0.9,
+      "confirm_seconds": 8.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0009279020135473694,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.033149435329792615,
+          "mean_episodes": 2.111111111111111
+        }
+      }
+    },
+    {
+      "threshold": 0.9,
+      "confirm_seconds": 10.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.1111111111111111,
+      "val_state10_alarm_rate": 0.3333333333333333,
+      "val_youden": 0.3333333333333333,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 1,
+          "alarm_rate": 0.1111111111111111,
+          "mean_alarm_fraction": 0.0006186013423649129,
+          "mean_episodes": 0.1111111111111111
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 3,
+          "alarm_rate": 0.3333333333333333,
+          "mean_alarm_fraction": 0.027591641329321185,
+          "mean_episodes": 1.5555555555555556
+        }
+      }
+    },
+    {
+      "threshold": 0.9,
+      "confirm_seconds": 15.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.0,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.018532385686192532,
+          "mean_episodes": 1.1111111111111112
+        }
+      }
+    },
+    {
+      "threshold": 0.9,
+      "confirm_seconds": 20.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.0,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.012586364410585157,
+          "mean_episodes": 0.4444444444444444
+        }
+      }
+    },
+    {
+      "threshold": 0.9,
+      "confirm_seconds": 30.0,
+      "val_state0_alarm_rate": 0.0,
+      "val_state5_alarm_rate": 0.0,
+      "val_state10_alarm_rate": 0.2222222222222222,
+      "val_youden": 0.2222222222222222,
+      "val": {
+        "0": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "5": {
+          "videos": 9,
+          "alarm_videos": 0,
+          "alarm_rate": 0.0,
+          "mean_alarm_fraction": 0.0,
+          "mean_episodes": 0.0
+        },
+        "10": {
+          "videos": 9,
+          "alarm_videos": 2,
+          "alarm_rate": 0.2222222222222222,
+          "mean_alarm_fraction": 0.007512632714472264,
+          "mean_episodes": 0.3333333333333333
+        }
+      }
+    }
+  ]
+}

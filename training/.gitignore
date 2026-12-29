@@ -1,0 +1,8 @@
+# 本地提取特征、日志和中间实验记录不提交，只保留最终部署模型对应产物
+extracted_features/
+extracted_features_sqi04/
+_*
+*.pid
+*.err
+runs/*
+!runs/ten64_300_no5_sqi04_conservative/

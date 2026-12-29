@@ -4,9 +4,10 @@ from pathlib import Path
 from collections import deque
 import tkinter as tk
 from tkinter import filedialog,messagebox
+import cv2
 from PIL import Image,ImageTk
 import numpy as np
-from engine import run
+from engine import run,rotate
 from behavior import Behavior
 from fatigue import Fusion
 from fatigue_view import FatigueView
@@ -15,6 +16,7 @@ from wrist import Wrist,Comparison,EMPTY
 from export_results import save
 from camera_select import select_camera
 from local_paths import default_video
+from pulse_metrics import SQI_MIN
 
 BG='#09121e'; PANEL='#112030'; INSET='#0d1a29'; INK='#e8f2fc'; GRAY='#9caec1'
 MINT='#55e1c0'; BLUE='#65baff'; GOLD='#ffbd70'; PURPLE='#c09fff'; RED='#ff988d'
@@ -91,6 +93,13 @@ class Studio:
         self.speed=[1]; self.busy=False; self.closing=False
         self.folder=None; self.packet=None
         self.path=default_video()
+        self.seek_event=threading.Event()
+        self.seek_target=[0.0]
+        self.seeking=False
+        self.preview_seeked=False
+        self.video_duration=0.0
+        self.video_fps=0.0
+        self.seek_value=0.0
         page=box(root,BG);page.pack(fill='both',expand=True,padx=18,pady=10)
         top=box(page,BG);top.pack(fill='x',pady=(0,9))
         self.brand=tk.Label(top,text='rppg',bg=BG,fg=MINT,font=(FONT,16,'bold'))
@@ -148,6 +157,16 @@ class Studio:
         self.face=label(header,'等待输入',9,GRAY);self.face.pack(side='right')
         self.frameinfo=label(left,'自动识别人脸  ·  请保持正面、均匀光照',9,GRAY)
         self.frameinfo.pack(side='bottom',pady=5)
+        self.seekbox=box(left)
+        self.seekbox.pack(side='bottom',fill='x',padx=10,pady=(0,3))
+        self.seek=tk.Canvas(self.seekbox,bg=BG,height=22,highlightthickness=0)
+        self.seek.pack(side='left',fill='x',expand=True)
+        self.seek_time=label(self.seekbox,'00:00 / 00:00',9,GRAY,width=13)
+        self.seek_time.pack(side='right',padx=(8,0))
+        self.seek.bind('<Configure>',lambda _:self.draw_seek())
+        self.seek.bind('<Button-1>',self.seek_click)
+        self.seek.bind('<B1-Motion>',self.seek_drag)
+        self.seek.bind('<ButtonRelease-1>',self.seek_release)
         self.screen=tk.Canvas(left,bg=INSET,highlightthickness=0)
         self.screen.pack(fill='both',expand=True,padx=10)
         self.waves=tk.Canvas(main,bg=PANEL,highlightthickness=0)
@@ -210,8 +229,84 @@ class Studio:
             self.file.config(text='  '+(self.path.parent.name+' / '+self.path.name)[-18:] if self.path else '  尚未选择')
             self.file.pack(side='left',fill='x',expand=True)
         self.play.config(state='disabled' if self.cam else 'normal')
+        if self.cam:
+            self.video_duration=0.0; self.video_fps=0.0; self.seek_value=0.0; self.draw_seek()
+        else:self.update_video_info()
         if self.cam and not self.busy:
             self.begin()
+
+    def update_video_info(self):
+        self.video_duration=0.0; self.video_fps=0.0; self.seek_value=0.0
+        self.preview_seeked=False
+        if self.path and self.path.is_file():
+            cap=cv2.VideoCapture(str(self.path))
+            try:
+                if cap.isOpened():
+                    fps=float(cap.get(cv2.CAP_PROP_FPS)); frames=float(cap.get(cv2.CAP_PROP_FRAME_COUNT))
+                    if np.isfinite(fps) and fps>0 and np.isfinite(frames) and frames>0:
+                        self.video_fps=fps; self.video_duration=frames/fps
+            finally:cap.release()
+        self.draw_seek()
+
+    def seek_from_x(self,x):
+        w=max(self.seek.winfo_width(),2); pad=10
+        frac=min(1.0,max(0.0,(x-pad)/max(1,w-2*pad)))
+        return frac*self.video_duration
+
+    def draw_seek(self):
+        c=self.seek; c.delete('all')
+        w=max(c.winfo_width(),2); h=max(c.winfo_height(),2); y=h/2; pad=10
+        c.create_line(pad,y,w-pad,y,fill='#28435a',width=4,capstyle='round')
+        if not getattr(self,'cam',False) and self.video_duration>0:
+            frac=min(1.0,max(0.0,self.seek_value/self.video_duration))
+            x=pad+frac*(w-2*pad)
+            c.create_line(pad,y,x,y,fill=MINT,width=4,capstyle='round')
+            c.create_oval(x-6,y-6,x+6,y+6,fill=MINT,outline=BG,width=2)
+        else:
+            c.create_text(w/2,y,text='实时摄像头 · 无进度条' if getattr(self,'cam',False) else '请选择离线视频',
+                          fill=GRAY,font=(FONT,9))
+        self.seek_time.config(text=f'{clock(self.seek_value)} / {clock(self.video_duration)}')
+
+    def seek_click(self,event):
+        if self.cam or self.video_duration<=0:return
+        self.seeking=True; self.seek_value=self.seek_from_x(event.x); self.draw_seek()
+
+    def seek_drag(self,event):
+        if not self.seeking or self.cam or self.video_duration<=0:return
+        self.seek_value=self.seek_from_x(event.x); self.draw_seek()
+
+    def seek_release(self,event):
+        if not self.seeking:return
+        self.seeking=False
+        if self.cam or self.video_duration<=0:return
+        sec=min(self.video_duration,max(0.0,self.seek_value))
+        self.seek_value=sec; self.draw_seek()
+        if self.busy:
+            self.seek_target[0]=sec; self.seek_event.set()
+            self.status.config(text='●  跳转中',fg=MINT)
+            self.notice.config(text=f'已跳转到 {clock(sec)}，将从该位置重新分析并清空之前结果')
+        else:
+            self.preview_seeked=True
+            self.show_preview(sec)
+            self.status.config(text='●  已定位到 '+clock(sec),fg=MINT)
+
+    def show_preview(self,seconds):
+        if not self.path or not self.path.is_file():return
+        cap=cv2.VideoCapture(str(self.path))
+        try:
+            if not cap.isOpened():return
+            fps=float(cap.get(cv2.CAP_PROP_FPS)); frames=int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
+            if not np.isfinite(fps) or fps<=0:return
+            idx=min(max(0,int(round(seconds*fps))),max(0,frames-1)) if frames>0 else 0
+            cap.set(cv2.CAP_PROP_POS_FRAMES,idx)
+            ok,frame=cap.read()
+            if not ok:return
+        finally:cap.release()
+        if self.angle.get()!='自动':frame=rotate(frame,int(self.angle.get()[:-1]))
+        rgb=cv2.cvtColor(frame,cv2.COLOR_BGR2RGB)
+        total=max(frames,0)
+        self.packet=(rgb,idx/fps if fps else seconds,idx+1,total,fps,True,None,None,[],True)
+        self.draw_video()
 
     def choose(self):
         p=filedialog.askopenfilename(title='选择检测视频',filetypes=[('视频','*.mp4 *.mov *.avi *.mkv *.m4v *.webm'),('全部','*.*')])
@@ -233,6 +328,12 @@ class Studio:
         self.behavior=Behavior()
         self.fusion=Fusion()
         self.stop.clear();self.pause.clear();self.mail.clear()
+        self.seek_event.clear()
+        start_at=self.seek_value if (not self.cam and self.preview_seeked) else 0.0
+        self.seek_target[0]=start_at
+        self.preview_seeked=False
+        if not self.cam:
+            self.seek_value=start_at; self.draw_seek()
         self.comparison=Comparison(self.wrist) if self.cam else None
         self.packet=None
         self.result.config(state='disabled')
@@ -256,7 +357,8 @@ class Studio:
             def send(*args):self.mail.append(args)
             self.fusion.load(self.cam,self.wrist)
             with self.behavior as tracker:
-                s=run(source,angle,send,self.stop,self.pause,self.speed,comparison=self.comparison,behavior=tracker,fusion=self.fusion)
+                s=run(source,angle,send,self.stop,self.pause,self.speed,comparison=self.comparison,behavior=tracker,fusion=self.fusion,
+                      seek_event=None if self.cam else self.seek_event,seek_target=None if self.cam else self.seek_target)
                 tracker.finish(s.fps)
             if not s.frames:
                 self.events.put(('error','没有收到输入帧'));return
@@ -298,6 +400,11 @@ class Studio:
         if self.mail:
             prev=self.packet
             self.packet=self.mail.pop()
+            if not self.cam and not self.seeking and self.video_duration>0:
+                self.seek_value=min(self.video_duration,max(0.0,self.packet[1]))
+                self.draw_seek()
+            if self.status.cget("text")=="●  跳转中":
+                self.status.config(text='Ⅱ  已暂停' if self.pause.is_set() else '●  检测中',fg=MINT)
             self.draw_video()
             if not prev or prev[6] is not self.packet[6] or prev[7]!=self.packet[7]:self.draw_signals()
         while not self.events.empty():
@@ -339,8 +446,10 @@ class Studio:
             c.create_arc(x/2-23,y/2-12,x/2+23,y/2+18,start=0,extent=180,style='arc',outline='#7393aa',width=2)
             c.create_text(x/2,y/2+48,text='选择视频后开始检测，或点击「电脑摄像头」',fill=GRAY,font=(FONT,10))
             return
-        img,t,n,total,fps,found,view,start,history=self.packet
-        if start is None:state,col='未找到人脸',GOLD
+        img,t,n,total,fps,found,view,start,history=self.packet[:9]
+        preview=len(self.packet)>9 and self.packet[9]
+        if preview:state,col='视频预览',GRAY
+        elif start is None:state,col='未找到人脸',GOLD
         elif not found:state,col='短时沿用人脸框',GOLD
         else:state,col='●  已定位',MINT
         self.face.config(text=state,fg=col)
@@ -356,7 +465,7 @@ class Studio:
         c=self.waves;c.delete('all')
         t,start,view,history=0,None,None,[]
         if self.packet:
-            t=self.packet[1];view,start,history=self.packet[6:]
+            t=self.packet[1];view,start,history=self.packet[6:9]
         raw,pulse,weights,center,vals,score,end=view or (None,None,None,None,None,None,0)
         w,h=c.winfo_width(),c.winfo_height()
         def text(x,y,s,color=INK,size=10,anchor='w'):
@@ -370,7 +479,7 @@ class Studio:
             text(16,y+dy*.37,name,col)
             plot(c,82,y,w-102,dy*.77,z,col)
         if end:
-            text(16,h-19,f'短窗 SQI  {score:.2f}    ·    指标至 '+clock(start+end)+'    ·    橙色仅供诊断',MINT if score>.5 else GOLD,10)
+            text(16,h-19,f'短窗 SQI  {score:.2f}    ·    指标至 '+clock(start+end)+'    ·    橙色仅供诊断',MINT if score>SQI_MIN else GOLD,10)
         else:text(16,h-19,'等待人脸输入' if start is None else '正在积累波形',GRAY,10)
         paired=self.comparison.values if self.comparison else {}
         refs=paired.get((start,end),EMPTY)

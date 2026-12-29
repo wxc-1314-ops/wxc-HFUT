@@ -87,6 +87,31 @@ class Wrist:
             self.total=0
             self.state='等待波形'
 
+    def set_state(self,state):
+        with self.lock:
+            self.state=str(state)
+
+    def add_batch(self,now,fs,ppgs,ecgs):
+        try:
+            p=np.asarray(ppgs,dtype=float)
+            e=np.asarray(ecgs,dtype=float)
+        except (TypeError,ValueError):
+            return False
+        if len(p)==0 or len(p)!=len(e) or fs<8 or not np.isfinite(p).all() or not np.isfinite(e).all():
+            return False
+        with self.lock:
+            if self.batches:
+                prev=self.batches[-1]
+                if fs!=prev[1] or now<=prev[0] or now-prev[0]>1:
+                    self.batches.clear()
+                    self.total=0
+            self.total+=len(p)
+            self.batches.append((float(now),float(fs),p))
+            while self.batches and self.batches[0][0]<now-130:
+                self.batches.popleft()
+            self.state=f'PPG  {fs:g} Hz'
+        return True
+
     def feed(self,line):
         a=np.fromstring(line,sep=' ')
         if len(a)<6:return

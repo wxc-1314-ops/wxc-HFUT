@@ -110,7 +110,9 @@ def calibrate(rows):
     valid &= (a[:,2]<.35)&(a[:,1]>.055)&(a[:,1]<.6)
     valid &= abs(a[:,6]-a[:,7])<.12
     for row,ok in zip(rows,valid):row.append(int(ok))
-    dt=np.diff(a[:,0],append=30.)
+    dt=np.diff(a[:,0])
+    tail=np.median(dt[dt>0]) if np.any(dt>0) else 1/30
+    dt=np.diff(a[:,0],append=a[-1,0]+max(float(tail),1e-3))
     coverage=np.minimum(dt,2*np.median(dt))[valid].sum()
     return (float(np.percentile(a[valid,1],70)) if coverage>=20-1e-8 else None),coverage
 
@@ -150,7 +152,22 @@ class Behavior:
         self.locked=False
         self.cut=self.base=None
         self.cover=0.
+        self.calib_start=None
         self.tmp=None
+
+    def reset(self):
+        with self.lock:
+            self.rows.clear()
+            self.history.clear()
+            self.events=type(self.events)()
+            self.locked=False
+            self.cut=self.base=None
+            self.cover=0.
+            self.calib_start=None
+        mesh=getattr(self,'mesh',None)
+        if mesh is not None:
+            try:mesh.reset()
+            except Exception:pass
 
     def __enter__(self):
         import mediapipe as mp
@@ -186,14 +203,16 @@ class Behavior:
     def push(self,img,t):
         row=measure(img,self.mesh,t,self)
         with self.lock:
-            if t>=30 and not self.locked:self.lock_threshold()
+            if self.calib_start is None:self.calib_start=t
+            if t-self.calib_start>=30 and not self.locked:self.lock_threshold()
             if self.locked:classify(row,self.cut,self.history)
             self.events.push(row)
             self.rows.append(row)
 
     def finish(self,fps):
         with self.lock:
-            if not self.locked and self.rows and fps and self.rows[-1][0]+1/fps>=30-1e-6:
+            if (not self.locked and self.rows and self.calib_start is not None and fps
+                    and self.rows[-1][0]-self.calib_start+1/fps>=30-1e-6):
                 self.lock_threshold()
 
             self.events.finish()

@@ -1,0 +1,43 @@
+{
+  "weights": "lstm_mha_ten.pt",
+  "columns": [
+    "EAR",
+    "MAR",
+    "PERCLOS",
+    "Pitch",
+    "Roll",
+    "HR",
+    "AVNN",
+    "SDNN",
+    "RMSSD",
+    "LF/HF"
+  ],
+  "frames": 300,
+  "positive": "疲劳",
+  "normalization": "window_minmax",
+  "missing_policy": {
+    "mode": "bounded_interp",
+    "fill_method": "ffill",
+    "max_gap_seconds": 15.0,
+    "max_missing_fraction": 0.35,
+    "max_channel_missing_fraction": 0.5,
+    "behavior_max_missing_fraction": 0.0,
+    "fill_channels": [
+      "HR",
+      "AVNN",
+      "SDNN",
+      "RMSSD",
+      "LF/HF"
+    ]
+  },
+  "bias_calibration": {
+    "validation_f1_threshold": 0.5949999999999998,
+    "validation_f1_at_threshold": 0.41839762611275966,
+    "validation_alert_fpr_at_threshold": 0.0975609756097561,
+    "max_alert_fpr_constraint": 0.1,
+    "logit_bias_shift": -0.3846743384390896,
+    "original_final_bias": 0.003636687994003296,
+    "calibrated_final_bias": -0.3810376524925232,
+    "note": "平台仍按 score>0.5 判疲劳；偏置已并入最后一层 Linear.bias"
+  }
+}
