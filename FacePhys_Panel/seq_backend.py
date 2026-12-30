@@ -2,6 +2,8 @@
 from pathlib import Path
 import numpy as np
 import cv2
+from face_regions import sample_regions
+from heart_review import HeartReview
 from scipy.fft import rfft,irfft
 from scipy.interpolate import CubicSpline
 from pulse_metrics import Pulse,InvalidStep
@@ -23,6 +25,7 @@ class SeqModel:
     def reset(self):pass
 
     def crop(self,img,lm):
+        self.aux=None
         if lm is None:return [],None,False
         h,w=img.shape[:2]
         pts=np.array([(p.x,p.y) for p in lm])
@@ -37,6 +40,7 @@ class SeqModel:
         self.box=box
         (x,y),(u,v)=np.rint(box.clip(0,1)*[w,h]).astype(int)
         if min(u-x,v-y)<8:return [],None,True
+        self.aux=sample_regions(img,(x,y,u,v))
         rgb=cv2.resize(img[y:v,x:u],(8,8),interpolation=cv2.INTER_AREA)
         return [np.int32([[x,y],[u,y],[u,v],[x,v]])],rgb[:,:,::-1].copy(),jump
 
@@ -74,9 +78,12 @@ class SeqPulse(Pulse):
         self.frames=[]
         self.next=15.
         self.done=0
+        self.review=HeartReview()
 
     def add(self,t,row):
         now=t-self.start
+        self.review.observe(now,row,getattr(self.model,"aux",None))
+        self.model.aux=None
         self.times.append(now)
         self.frames.append(row)
         self.raw.append(None)
