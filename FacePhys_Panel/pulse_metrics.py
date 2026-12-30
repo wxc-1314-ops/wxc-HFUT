@@ -47,6 +47,7 @@ class Pulse:
         if np.ptp(raw)<1e-8:raise ValueError('无波形')
         sqi=float(sdk.SQI(raw,sr=fs))
         y=sdk.bandpass_filter(raw,fs=fs)
+        self.hr_band=y.copy()
         try:
             norm=sdk.norm_bvp(y,sr=fs)
             if np.isfinite(norm).all():y=norm
@@ -55,7 +56,14 @@ class Pulse:
         return fs,sqi,y
 
     def estimate_hr(self,y,rate,t):
-        return self.model.sdk.get_hr(y,rate),'频域'
+        primary=self.model.sdk.get_hr(y,rate)
+        if not hasattr(self,'review'):return primary,'频域'
+        try:
+            return self.review.choose(t,y,self.hr_band,rate,self.hr_quality,primary)
+        except Exception as exc:
+            # Review is auxiliary. A failed check must not take down native HR or PRV.
+            self.errors.append((t,min(t,30),'复核回退',str(exc)))
+            return primary,'频域回退'
 
     def update(self):
         sdk=self.model.sdk
@@ -74,7 +82,7 @@ class Pulse:
                     if i:
                         values.flags[i]='低 SQI'
                         return
-                    flag='低 SQI · 频域'
+                    flag='低 SQI · '+flag
                 values[i]=float(v)
                 values.flags[i]=flag
             else:values.flags[i]='无有效值'
@@ -85,6 +93,7 @@ class Pulse:
                 rate,score,y=self.analyze(span)
                 if not long:
                     fs,q=rate,score
+                    self.hr_quality=q
                     self.last_wave=y[-round(20*fs):]
                     put(0,*self.estimate_hr(y,rate,t))
                     idx=[1,2,3]
@@ -113,7 +122,7 @@ class Pulse:
         for i,v in enumerate(diagnostic):
             if v is not None:
                 self.display[i]=v
-                self.display.flags[i]='低质·诊断'
+                self.display.flags[i]='低质·复核' if i==0 and '复核峰' in values.flags[i] else '低质·诊断'
         self.details.append((fs,q,lf_q,values.flags))
         self.preview()
 

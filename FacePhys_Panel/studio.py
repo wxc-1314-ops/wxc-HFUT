@@ -81,7 +81,7 @@ def plot(c,x,y,w,h,data,color,hr=False,reference=None):
 class Studio:
     def __init__(self,root):
         self.root=root
-        root.title('rppg  ·  非接触式生理信号检测')
+        root.title('rppg  ·  心率防突变版  ·  非接触式生理信号检测')
         root.configure(bg=BG)
         width=min(1240,root.winfo_screenwidth()-36)
         height=min(875,root.winfo_screenheight()-85)
